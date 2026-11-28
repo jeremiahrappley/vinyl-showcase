@@ -1,0 +1,386 @@
+{
+  "id": 38603238,
+  "status": "Accepted",
+  "year": 2026,
+  "resource_url": "https://api.discogs.com/releases/38603238",
+  "uri": "https://www.discogs.com/release/38603238-Slayyyter-Starfucker-Deluxxxe",
+  "artists": [
+    {
+      "name": "Slayyyter",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 6821117,
+      "resource_url": "https://api.discogs.com/artists/6821117",
+      "thumbnail_url": "https://i.discogs.com/l2BF0TawgLN9yOKxppuFprKkDyuq6pxJNTrZj-SwKJk/rs:fit/g:sm/q:90/h:600/w:391/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY4MjEx/MTctMTc3NDcxOTk0/Ni0xNjUwLmpwZWc.jpeg"
+    }
+  ],
+  "artists_sort": "Slayyyter",
+  "labels": [
+    {
+      "name": "Fader Label",
+      "catno": "075678581878",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 44882,
+      "resource_url": "https://api.discogs.com/labels/44882",
+      "thumbnail_url": "https://i.discogs.com/4LY2MWCqL3FAWpe2NYTJUXBih7TahPdYDfiYL7vykSg/rs:fit/g:sm/q:90/h:119/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0ODgy/LTExOTE2MjQwNjku/anBlZw.jpeg"
+    },
+    {
+      "name": "TenThousand Projects",
+      "catno": "TNHD729615.1",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 1423931,
+      "resource_url": "https://api.discogs.com/labels/1423931",
+      "thumbnail_url": "https://i.discogs.com/gPnN83R-hu4LGx8zOH5NjQAuvOjcQ5eLqi0N88fiSi8/rs:fit/g:sm/q:90/h:120/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0MjM5/MzEtMTY0NTMwNDI2/Ny00Nzg5LmpwZWc.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "12\"",
+        "33 ⅓ RPM",
+        "Album",
+        "Deluxe Edition",
+        "Limited Edition"
+      ],
+      "text": "Gold"
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 412,
+    "want": 38,
+    "rating": {
+      "count": 52,
+      "average": 4.73
+    },
+    "submitter": {
+      "username": "stloser",
+      "resource_url": "https://api.discogs.com/users/stloser"
+    },
+    "contributors": [
+      {
+        "username": "stloser",
+        "resource_url": "https://api.discogs.com/users/stloser"
+      },
+      {
+        "username": "Aik1891Stockholm",
+        "resource_url": "https://api.discogs.com/users/Aik1891Stockholm"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2026-10-03T05:35:12-07:00",
+  "date_changed": "2026-10-18T03:25:56-07:00",
+  "num_for_sale": 37,
+  "lowest_price": 28.56,
+  "master_id": 3247921,
+  "master_url": "https://api.discogs.com/masters/3247921",
+  "title": "Starfucker Deluxxxe",
+  "country": "Worldwide",
+  "released": "2026-10-02",
+  "notes": "Retail/D2C deluxe edition pressed on gold shimmer vinyl. \nFeatures three additional tracks. (A1, A2, A3)",
+  "released_formatted": "02 Oct 2026",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "075678581878"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=U8gtVljq4cg",
+      "title": "Slayyyter - I Love Hollywood! (Official Music Video)",
+      "description": "Stream \"STARFUCKER\": https://slayyyter.lnk.to/starfucker\n\nTICKETS: https://www.slayyyter.com/tour\n\nFOLLOW SLAYYYTTER:\nInstagram: https://www.instagram.com/slayyyter/ \nTwitter: https://twitter.com/slayyyter \nTik Tok: https://tiktok.com/@slayyyter \nFacebook",
+      "duration": 238,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=NxnTxDWbGpg",
+      "title": "Slayyyter - Erotic Electronic (Official Music Video)",
+      "description": "Erotic Electronic is Out Now: https://Slayyyter.lnk.to/eroticelectronic\n\nFOLLOW SLAYYYTTER\nInstagram: https://www.instagram.com/slayyyter/\nTwitter: https://twitter.com/slayyyter\nTik Tok: https://tiktok.com/@slayyyter\nFacebook: https://www.facebook.com/sla",
+      "duration": 143,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=_YHYxw_Yc5I",
+      "title": "Slayyyter - Miss Belladonna (Official Visualizer)",
+      "description": "Miss Belladonna is Out Now: https://Slayyyter.lnk.to/missbelladonna\n\nFOLLOW SLAYYYTTER \nInstagram: https://www.instagram.com/slayyyter/ \nTwitter: https://twitter.com/slayyyter \nTik Tok: https://tiktok.com/@slayyyter \nFacebook: https://www.facebook.com/sla",
+      "duration": 184,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=JzFCHd2l_VU",
+      "title": "Slayyyter - Dramatic (Official Visualizer)",
+      "description": "\"STARFUCKER\" is out now: https://slayyyter.lnk.to/starfucker\n\nFOLLOW SLAYYYTTER:\nInstagram: https://www.instagram.com/slayyyter/ \nTwitter: https://twitter.com/slayyyter \nTik Tok: https://tiktok.com/@slayyyter \nFacebook: https://www.facebook.com/slayyyter\n",
+      "duration": 193,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=W24NUKm_Q-I",
+      "title": "Slayyyter - My Body (Official Visualizer)",
+      "description": "\"STARFUCKER\" is out now: https://slayyyter.lnk.to/starfucker\n\nFOLLOW SLAYYYTTER:\nInstagram: https://www.instagram.com/slayyyter/ \nTwitter: https://twitter.com/slayyyter \nTik Tok: https://tiktok.com/@slayyyter \nFacebook: https://www.facebook.com/slayyyter\n",
+      "duration": 220,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=F8oIa4DLFEk",
+      "title": "Slayyyter - Memories Of You (Official Visualizer)",
+      "description": "\"STARFUCKER\" is out now: https://slayyyter.lnk.to/starfucker\n\nFOLLOW SLAYYYTTER:\nInstagram: https://www.instagram.com/slayyyter/ \nTwitter: https://twitter.com/slayyyter \nTik Tok: https://tiktok.com/@slayyyter \nFacebook: https://www.facebook.com/slayyyter\n",
+      "duration": 172,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=hC2DVk9f-iY",
+      "title": "Slayyyter - Rhinestone Heart (Official Visualizer)",
+      "description": "\"STARFUCKER\" is out now: https://slayyyter.lnk.to/starfucker\n\nFOLLOW SLAYYYTTER:\nInstagram: https://www.instagram.com/slayyyter/ \nTwitter: https://twitter.com/slayyyter \nTik Tok: https://tiktok.com/@slayyyter \nFacebook: https://www.facebook.com/slayyyter\n",
+      "duration": 150,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=40rBWzliPY8",
+      "title": "Slayyyter - Purrr (Official Visualizer)",
+      "description": "Stream \"STARFUCKER\": https://slayyyter.lnk.to/starfucker\n\nTICKETS: https://www.slayyyter.com/tour\n\nFOLLOW SLAYYYTTER:\nInstagram: https://www.instagram.com/slayyyter/ \nTwitter: https://twitter.com/slayyyter \nTik Tok: https://tiktok.com/@slayyyter \nFacebook",
+      "duration": 131,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=SOehdR_0Rcc",
+      "title": "Slayyyter - Plastic (Official Visualizer)",
+      "description": "\"STARFUCKER\" is out now: https://slayyyter.lnk.to/starfucker\n\nFOLLOW SLAYYYTTER:\nInstagram: https://www.instagram.com/slayyyter/ \nTwitter: https://twitter.com/slayyyter \nTik Tok: https://tiktok.com/@slayyyter \nFacebook: https://www.facebook.com/slayyyter\n",
+      "duration": 161,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=D50W01y12HQ",
+      "title": "Slayyyter - Girl Like Me (Official Visualizer)",
+      "description": "\"STARFUCKER\" is out now: https://slayyyter.lnk.to/starfucker\n\nFOLLOW SLAYYYTTER:\nInstagram: https://www.instagram.com/slayyyter/ \nTwitter: https://twitter.com/slayyyter \nTik Tok: https://tiktok.com/@slayyyter \nFacebook: https://www.facebook.com/slayyyter\n",
+      "duration": 167,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=1pk8USSFwL8",
+      "title": "Slayyyter - Tear Me Open (Official Visualizer)",
+      "description": "\"STARFUCKER\" is out now: https://slayyyter.lnk.to/starfucker\n\nFOLLOW SLAYYYTTER:\nInstagram: https://www.instagram.com/slayyyter/ \nTwitter: https://twitter.com/slayyyter \nTik Tok: https://tiktok.com/@slayyyter \nFacebook: https://www.facebook.com/slayyyter\n",
+      "duration": 217,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=I3FUcbnW12I",
+      "title": "Slayyyter - Out Of Time (Official Visualizer)",
+      "description": "Out Of Time is Out Now: https://slayyyter.lnk.to/outoftime\n\nFOLLOW SLAYYYTTER \nInstagram: https://www.instagram.com/slayyyter/ \nTwitter: https://twitter.com/slayyyter \nTik Tok: https://tiktok.com/@slayyyter \nFacebook: https://www.facebook.com/slayyyter\n\nC",
+      "duration": 189,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Electronic",
+    "Pop"
+  ],
+  "styles": [
+    "Dance-pop",
+    "Synthwave",
+    "Electro House"
+  ],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Starfucker",
+      "duration": "3:25"
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Makeup",
+      "extraartists": [
+        {
+          "name": "Lolo Zouaï",
+          "anv": "",
+          "join": "",
+          "role": "Featuring",
+          "tracks": "",
+          "id": 6265638,
+          "resource_url": "https://api.discogs.com/artists/6265638"
+        }
+      ],
+      "duration": "3:11"
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "James Dean",
+      "duration": "2:29"
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "I Love Hollywood!",
+      "duration": "3:04"
+    },
+    {
+      "position": "A5",
+      "type_": "track",
+      "title": "Miss Belladonna",
+      "duration": "3:04"
+    },
+    {
+      "position": "A6",
+      "type_": "track",
+      "title": "Dramatic",
+      "duration": "3:11"
+    },
+    {
+      "position": "A7",
+      "type_": "track",
+      "title": "My Body",
+      "duration": "3:41"
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Memories Of You",
+      "duration": "2:52"
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Rhinestone Heart",
+      "duration": "2:29"
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Erotic Electronic",
+      "duration": "2:23"
+    },
+    {
+      "position": "B4",
+      "type_": "track",
+      "title": "Purrr",
+      "duration": "2:11"
+    },
+    {
+      "position": "B5",
+      "type_": "track",
+      "title": "Plastic",
+      "duration": "2:41"
+    },
+    {
+      "position": "B6",
+      "type_": "track",
+      "title": "Girl Like Me",
+      "duration": "2:46"
+    },
+    {
+      "position": "B7",
+      "type_": "track",
+      "title": "Tear Me Open",
+      "duration": "3:38"
+    },
+    {
+      "position": "B8",
+      "type_": "track",
+      "title": "Out Of Time",
+      "duration": "3:10"
+    }
+  ],
+  "extraartists": [
+    {
+      "name": "Slayyyter",
+      "anv": "",
+      "join": "",
+      "role": "Written By",
+      "tracks": "",
+      "id": 0,
+      "resource_url": ""
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/_zGlctlUCQZ6X5T-LAiqh4W5sD8GddDOr09v8s61DDo/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzE2/MjEtNzI2OS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/_zGlctlUCQZ6X5T-LAiqh4W5sD8GddDOr09v8s61DDo/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzE2/MjEtNzI2OS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/qedGOOQMQCzjOGOn9WAOBkSoQs82IBarBVhIKvaC5V0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzE2/MjEtNzI2OS5qcGVn.jpeg",
+      "width": 586,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/xDtWVyBt7vvXWATGC-pqmnU2mEElEjf7T40gI1Q2aJc/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzE2/MjEtODQ1NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/xDtWVyBt7vvXWATGC-pqmnU2mEElEjf7T40gI1Q2aJc/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzE2/MjEtODQ1NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/nwSsCj0xeKXqUrZ43EbUEbvG5qBhnZ19jI89LBwZKaE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzE2/MjEtODQ1NC5qcGVn.jpeg",
+      "width": 600,
+      "height": 572
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/T-qDtmLwslXZ-aAU76f_Pu6x75MgnwOmnuVVDo3aqkc/rs:fit/g:sm/q:90/h:600/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzE2/MjEtMjUwOC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/T-qDtmLwslXZ-aAU76f_Pu6x75MgnwOmnuVVDo3aqkc/rs:fit/g:sm/q:90/h:600/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzE2/MjEtMjUwOC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/cKPC91VkuPHxIjjFSvifYBHt2cdzeA-XwA5vbKpQa7A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzE2/MjEtMjUwOC5qcGVn.jpeg",
+      "width": 580,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/seiMzd6TqwZykqFDEVmpOz15Xmn7_51CqcbVJdTsKUM/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzIx/NDAtMjgxMC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/seiMzd6TqwZykqFDEVmpOz15Xmn7_51CqcbVJdTsKUM/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzIx/NDAtMjgxMC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/GvQpVNRxb2GY-rDo8ch56soTCyYdclrXfI2hfYWv4BM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzIx/NDAtMjgxMC5qcGVn.jpeg",
+      "width": 600,
+      "height": 583
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/2wJyasgNSPHc69GuvyJeG4lgz7bLx4-XBdXk4jBnsjU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzIy/OTMtNDk2OC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/2wJyasgNSPHc69GuvyJeG4lgz7bLx4-XBdXk4jBnsjU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzIy/OTMtNDk2OC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/7Jd0EmKr0mG5EnO64kditZzjWytzXi29SfYabF-M9_E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzIy/OTMtNDk2OC5qcGVn.jpeg",
+      "width": 600,
+      "height": 592
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/EJa44xeixQNRae4uOG_0Mr5x73YS37j2amiTGdFxrgw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgy/NzItNDE3OS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/EJa44xeixQNRae4uOG_0Mr5x73YS37j2amiTGdFxrgw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgy/NzItNDE3OS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/BU4lPKeL0yt5uTJvtaaDE81EBSHQC_2JOOme9Cdlp2w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgy/NzItNDE3OS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/DbY75ImIzanWh7Ek4iJvRTOxg15piXwQCNOIelPVcVE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgy/NzItMjM5Ni5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/DbY75ImIzanWh7Ek4iJvRTOxg15piXwQCNOIelPVcVE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgy/NzItMjM5Ni5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/PTQgO4f2tIdo6Y4XqmsQqHnq09nbkDWU_kxD5F1tw_g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgy/NzItMjM5Ni5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/aJ8lrTOawv7ShFLnh2aoVSxWdDcrk1-hs-8w0i-AufI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgy/OTMtODk5NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/aJ8lrTOawv7ShFLnh2aoVSxWdDcrk1-hs-8w0i-AufI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgy/OTMtODk5NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/8a-q1dKXb1DrVQcXZP5BK6jDPWUkpyddbUVIm3Qy1ig/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgy/OTMtODk5NC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/8fp_va9ZuqhfALZxfH1zacLXIg8DExoE8ySVT6Rj5rk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgz/MDAtODAxNi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/8fp_va9ZuqhfALZxfH1zacLXIg8DExoE8ySVT6Rj5rk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgz/MDAtODAxNi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/A-Pyyqw3ofulWfPl6dKdvkyKozq6XhrVdZ91Kpr9YuA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwNDgz/MDAtODAxNi5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/qedGOOQMQCzjOGOn9WAOBkSoQs82IBarBVhIKvaC5V0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAz/MjM4LTE3OTEwMzE2/MjEtNzI2OS5qcGVn.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

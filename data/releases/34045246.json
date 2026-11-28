@@ -1,0 +1,401 @@
+{
+  "id": 34045246,
+  "status": "Accepted",
+  "year": 2025,
+  "resource_url": "https://api.discogs.com/releases/34045246",
+  "uri": "https://www.discogs.com/release/34045246-Miley-Cyrus-Something-Beautiful",
+  "artists": [
+    {
+      "name": "Miley Cyrus",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 676432,
+      "resource_url": "https://api.discogs.com/artists/676432",
+      "thumbnail_url": "https://i.discogs.com/Kqt4byk3jJfkpp5CiW8e_-XnI-grrWwRNY3FI3BbMZY/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY3NjQz/Mi0xNzg4NzU3ODQ0/LTcyNzkuanBlZw.jpeg"
+    }
+  ],
+  "artists_sort": "Miley Cyrus",
+  "labels": [
+    {
+      "name": "Columbia",
+      "catno": "19802901221",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 1866,
+      "resource_url": "https://api.discogs.com/labels/1866",
+      "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Sony Music",
+      "catno": "",
+      "entity_type": "4",
+      "entity_type_name": "Record Company",
+      "id": 25487,
+      "resource_url": "https://api.discogs.com/labels/25487",
+      "thumbnail_url": "https://i.discogs.com/O7quXBkakkeeljzb5ApIswR86acqIHTQ3qzBrCHmqzA/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NDg3/LTE3MDA5NDA1ODgt/MTYwNS5wbmc.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ]
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 1781,
+    "want": 167,
+    "rating": {
+      "count": 164,
+      "average": 4.65
+    },
+    "submitter": {
+      "username": "bartkus",
+      "resource_url": "https://api.discogs.com/users/bartkus"
+    },
+    "contributors": [
+      {
+        "username": "bartkus",
+        "resource_url": "https://api.discogs.com/users/bartkus"
+      },
+      {
+        "username": "myvinyldiscography",
+        "resource_url": "https://api.discogs.com/users/myvinyldiscography"
+      },
+      {
+        "username": "radiojohn",
+        "resource_url": "https://api.discogs.com/users/radiojohn"
+      },
+      {
+        "username": "Salchicha2554",
+        "resource_url": "https://api.discogs.com/users/Salchicha2554"
+      },
+      {
+        "username": "MrXavier4",
+        "resource_url": "https://api.discogs.com/users/MrXavier4"
+      },
+      {
+        "username": "plakachu",
+        "resource_url": "https://api.discogs.com/users/plakachu"
+      },
+      {
+        "username": "Kingo78",
+        "resource_url": "https://api.discogs.com/users/Kingo78"
+      },
+      {
+        "username": "mh.23",
+        "resource_url": "https://api.discogs.com/users/mh.23"
+      },
+      {
+        "username": "danieljack_13",
+        "resource_url": "https://api.discogs.com/users/danieljack_13"
+      },
+      {
+        "username": "hatfulofelt",
+        "resource_url": "https://api.discogs.com/users/hatfulofelt"
+      },
+      {
+        "username": "Spinning_Discs",
+        "resource_url": "https://api.discogs.com/users/Spinning_Discs"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2025-05-21T11:56:01-07:00",
+  "date_changed": "2026-06-14T08:27:07-07:00",
+  "num_for_sale": 67,
+  "lowest_price": 10.98,
+  "master_id": 3854392,
+  "master_url": "https://api.discogs.com/masters/3854392",
+  "title": "Something Beautiful",
+  "country": "US",
+  "released": "2025-05-30",
+  "notes": "Gatefold sleeve\n\nBarcode, Columbia and Sony Music logos on a sticker on rear shrink wrap",
+  "released_formatted": "30 May 2025",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "1 98029 0 1221 7",
+      "description": "Text sticker"
+    },
+    {
+      "type": "Barcode",
+      "value": "0198029012217",
+      "description": "Scanned"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AL 19802901221 2  BG ∇",
+      "description": "Side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BL 19802901221 3  BG ∇",
+      "description": "Side B runout"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=CXBFU97X61I",
+      "title": "Miley Cyrus - End of the World (Official Video)",
+      "description": "Official Video for “End of the World” by Miley Cyrus\n\nListen to & Download “End of the World” out now: https://MileyCyrus.lnk.to/EndoftheWorld\n\nSomething Beautiful -  Album Out May 30 | Pre-Order Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310",
+      "duration": 253,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=s8h4YNaX2aM",
+      "title": "Miley Cyrus - Easy Lover (Official Video)",
+      "description": "Official Video for “Easy Lover” by Miley Cyrus\n\nListen to & Download “Easy Lover” out now: https://MileyCyrus.lnk.to/EasyLover\n\nSomething Beautiful - Album Out Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-388-5120 \n\nLyrics:\n\nYou’re my baby\n",
+      "duration": 188,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=JX2GkxNT-IQ",
+      "title": "Miley Cyrus - Walk of Fame (Official Video) ft. Brittany Howard",
+      "description": "Official Video for “Walk of Fame” by Miley Cyrus ft. Brittany Howard\n\nSomething Beautiful - Album Out Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-388-5120 \n\nLyrics:\n\nEvery day\nEvery night it’s all the same\nHungry cries are calling out my n",
+      "duration": 362,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=y2nu8zpVBmY",
+      "title": "Miley Cyrus - Something Beautiful (Official Video)",
+      "description": "Official Video for “Something Beautiful” by Miley Cyrus\n\nListen to & Download “Something Beautiful” out now: https://MileyCyrus.lnk.to/SBMC\n\nSomething Beautiful -  Album Out May 30 | Pre-Order Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-38",
+      "duration": 277,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=ukTm71Id0uE",
+      "title": "Miley Cyrus - Every Girl You've Ever Loved (Official Video) ft. Naomi Campbell",
+      "description": "Official Video for “Every Girl You've Ever Loved” by Miley Cyrus ft. Naomi Campbell\n\nSomething Beautiful - Album Out Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-388-5120 \n\nLyrics:\n\nI match my bag to my new dress\nI’m still looking like a te",
+      "duration": 320,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=T3fA-4D71Kk",
+      "title": "Miley Cyrus - More to Lose (Official Video)",
+      "description": "Official Video for “More to Lose” by Miley Cyrus \n\nListen to & Download “More to Lose” out now: https://MileyCyrus.lnk.to/MoretoLose\n\nSomething Beautiful -  Album Out May 30 | Pre-Order Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-388-5120 ",
+      "duration": 282,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=id3gaI4gD_8",
+      "title": "Miley Cyrus - Reborn (Official Lyric Video)",
+      "description": "Official Lyric Video for “Reborn” by Miley Cyrus\n\nSomething Beautiful - Album Out Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-388-5120 \n\nLyrics:\n\nIf I break away any bodies between us\nWould you promise that I’m enough\nIf I give you all of ",
+      "duration": 344,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=sqEWXVn4-VM",
+      "title": "Miley Cyrus - Prelude (Official Video)",
+      "description": "Official Video for “Prelude” by Miley Cyrus \n\nListen to & Download “Prelude” out now: https://MileyCyrus.lnk.to/Prelude\n\nSomething Beautiful -  Album Out May 30 | Pre-Order Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-388-5120 \n\nMiley Cyrus",
+      "duration": 157,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=z-TKuYRJw4s",
+      "title": "Miley Cyrus - Interlude 1 (Official Audio)",
+      "description": "Official Audio for “Interlude 1” by Miley Cyrus\n\nSomething Beautiful - Album Out Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-388-5120 \n\nCredits:\n\nMusic Produced by: Miley Cyrus, Shawn Everett, Michael Pollack, Jonathan Rado, and Maxx Moran",
+      "duration": 76,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=ZtFgO3HFCwU",
+      "title": "Miley Cyrus - Interlude 2 (Official Audio)",
+      "description": "Official Audio for “Interlude 2” by Miley Cyrus\n\nSomething Beautiful - Album Out Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-388-5120 \n\nCredits:\n\nMusic Produced by: Miley Cyrus, Shawn Everett, Michael Pollack, Jonathan Rado, and Maxx Moran",
+      "duration": 91,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=Ku3qc0kJ2r4",
+      "title": "Miley Cyrus - Golden Burning Sun (Official Lyric Video)",
+      "description": "Official Lyric Video for “Golden Burning Sun” by Miley Cyrus\n\nSomething Beautiful - Album Out Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-388-5120 \n\nLyrics:\n\nI’ll tell everyone\nYou’re the only one I want\nCan I have you if I never let you d",
+      "duration": 295,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=vRJKxTx62xk",
+      "title": "Miley Cyrus - Pretend You're God (Official Lyric Video)",
+      "description": "Official Lyric Video for “Pretend You're God” by Miley Cyrus\n\nSomething Beautiful - Album Out Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-388-5120 \n\nLyrics:\n\nIn my dreams I see your face\nIt hits me like a thousand trains\nI don’t wanna wake",
+      "duration": 280,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=jWzDs7DnBkU",
+      "title": "Miley Cyrus - Give Me Love (Official Lyric Video)",
+      "description": "Official Lyric Video for “Give Me Love” by Miley Cyrus\n\nSomething Beautiful - Album Out Now: https://MileyCyrus.lnk.to/SomethingBeautiful\n\nText 310-388-5120 \n\nLyrics:\n\nI imagine a place at the dawn of creation\nA cityscape we paint in the dark\nThere’s a ca",
+      "duration": 232,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Pop"
+  ],
+  "styles": [],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Prelude",
+      "duration": "2:35"
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Something Beautiful",
+      "duration": "4:31"
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "End Of The World",
+      "duration": "4:10"
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "More To Lose",
+      "duration": "4:35"
+    },
+    {
+      "position": "A5",
+      "type_": "track",
+      "title": "Interlude 1",
+      "duration": "1:14"
+    },
+    {
+      "position": "A6",
+      "type_": "track",
+      "title": "Easy Lover",
+      "duration": "3:06"
+    },
+    {
+      "position": "A7",
+      "type_": "track",
+      "title": "Interlude 2",
+      "duration": "1:30"
+    },
+    {
+      "position": "A8",
+      "type_": "track",
+      "title": "Golden Burning Sun",
+      "duration": "4:54"
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Walk Of Fame",
+      "extraartists": [
+        {
+          "name": "Brittany Howard",
+          "anv": "",
+          "join": "",
+          "role": "Featuring",
+          "tracks": "",
+          "id": 2762227,
+          "resource_url": "https://api.discogs.com/artists/2762227"
+        }
+      ],
+      "duration": "6:00"
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Pretend You're God",
+      "duration": "4:39"
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Every Girl You've Ever Loved",
+      "extraartists": [
+        {
+          "name": "Naomi Campbell",
+          "anv": "",
+          "join": "",
+          "role": "Featuring",
+          "tracks": "",
+          "id": 36402,
+          "resource_url": "https://api.discogs.com/artists/36402"
+        }
+      ],
+      "duration": "5:18"
+    },
+    {
+      "position": "B4",
+      "type_": "track",
+      "title": "Reborn",
+      "duration": "5:42"
+    },
+    {
+      "position": "B5",
+      "type_": "track",
+      "title": "Give Me Love",
+      "duration": "3:51"
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/2lzagDDh7nHP2Fjtj8LqOI_5DoPIqwv7FJb21Pd-MOo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/MjAtOTA0Ny5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/2lzagDDh7nHP2Fjtj8LqOI_5DoPIqwv7FJb21Pd-MOo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/MjAtOTA0Ny5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/1dMW93J7-D1tjpn5jNA_IwCFMdjifNSAZXpM8tk4H80/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/MjAtOTA0Ny5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/-vnJSanxinXrgMNjyhrtH0TtvTzuc3lr2luZJ-qSbyM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/MzQtNTA4NS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/-vnJSanxinXrgMNjyhrtH0TtvTzuc3lr2luZJ-qSbyM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/MzQtNTA4NS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/6Wi48K-lVyE8yQXx0NBRShQkbwFLngxShQhHx0i8USs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/MzQtNTA4NS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/YubV1LZSyyMYh6KlDbC7zYMnjZerT4vtcHxlBtp8udI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/NDAtNDA1MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/YubV1LZSyyMYh6KlDbC7zYMnjZerT4vtcHxlBtp8udI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/NDAtNDA1MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/Vq-dd2hrFrHeo4Jcvd39a-TjubzxVJGJvNzDLWalJrY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/NDAtNDA1MC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/RCjevldP-8QkOL0sO5JatlkmMcrOwdS9OLSKgz6cXB4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/MjctNDcwMy5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/RCjevldP-8QkOL0sO5JatlkmMcrOwdS9OLSKgz6cXB4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/MjctNDcwMy5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/MAoNEjevbEAIbiGZobq0fZIoGnNq3zlXga15xnrsTac/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/MjctNDcwMy5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/G0daODBtBzGbSGYAbcpg6QAqq6KwYR3TikKyCCgbOmA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/NDUtMTgwMi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/G0daODBtBzGbSGYAbcpg6QAqq6KwYR3TikKyCCgbOmA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/NDUtMTgwMi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/mWkjyCvjyy9mVmLcVm5ULiaMQq4bT2myrYOVxVOFCPc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/NDUtMTgwMi5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/WPYIXT0qMllDBDDlqXQP3ctHOEjY16T6qXsBdf41Nl4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/NDctMzQ1NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/WPYIXT0qMllDBDDlqXQP3ctHOEjY16T6qXsBdf41Nl4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/NDctMzQ1NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/upAmpNe94YmjX60AOHDMINUNHRSYID-s-eIv8ZcwmXI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/NDctMzQ1NC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/1dMW93J7-D1tjpn5jNA_IwCFMdjifNSAZXpM8tk4H80/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDQ1/MjQ2LTE3NDg3Mjkz/MjAtOTA0Ny5qcGVn.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

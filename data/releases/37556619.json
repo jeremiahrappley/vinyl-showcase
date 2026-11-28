@@ -1,0 +1,249 @@
+{
+  "id": 37556619,
+  "status": "Accepted",
+  "year": 2026,
+  "resource_url": "https://api.discogs.com/releases/37556619",
+  "uri": "https://www.discogs.com/release/37556619-Zara-Larsson-Midnight-Sun",
+  "artists": [
+    {
+      "name": "Zara Larsson",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 3403812,
+      "resource_url": "https://api.discogs.com/artists/3403812",
+      "thumbnail_url": "https://i.discogs.com/mjsEb-FGzD7sgthLqyIAwnLOkqE2G0XwrGSFyUgSvUQ/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0MDM4/MTItMTc5MjM4NjUx/Mi02Njg4LnBuZw.jpeg"
+    }
+  ],
+  "artists_sort": "Zara Larsson",
+  "labels": [
+    {
+      "name": "Epic",
+      "catno": "19958440151",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 1005,
+      "resource_url": "https://api.discogs.com/labels/1005",
+      "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ]
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 281,
+    "want": 41,
+    "rating": {
+      "count": 36,
+      "average": 4.67
+    },
+    "submitter": {
+      "username": "zionsgate",
+      "resource_url": "https://api.discogs.com/users/zionsgate"
+    },
+    "contributors": [
+      {
+        "username": "zionsgate",
+        "resource_url": "https://api.discogs.com/users/zionsgate"
+      },
+      {
+        "username": "16jcantu",
+        "resource_url": "https://api.discogs.com/users/16jcantu"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2026-06-06T12:28:41-07:00",
+  "date_changed": "2026-06-09T09:38:38-07:00",
+  "num_for_sale": 24,
+  "lowest_price": 24.88,
+  "master_id": 3984226,
+  "master_url": "https://api.discogs.com/masters/3984226",
+  "title": "Midnight Sun",
+  "country": "US",
+  "released": "2026",
+  "released_formatted": "2026",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "199584401515"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=uvY8fdgezLQ",
+      "title": "Zara Larsson - Midnight Sun (Official Music Video)",
+      "description": "Zara Larsson - Midnight Sun (Official Music Video)\n\n\"Midnight Sun\" available at: https://ZaraLarsson.lnk.to/MidnightSunSingle\n\nFollow Zara Larsson: \nhttp://www.instagram.com/zaralarsson \nhttps://www.facebook.com/ZaraLarssonOfficial\nhttps://twitter.com/zar",
+      "duration": 188,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=N1o-jptI974",
+      "title": "Zara Larsson, PinkPantheress - Midnight Sun (Girls Trip - Official Visualizer)",
+      "description": "Zara Larsson & PinkPantheress - Midnight Sun (Girls Trip - Official Visualizer)\n\n\"Midnight Sun: Girls Trip\" available at: https://zaralarsson.lnk.to/MSGirlsTrip\n\nFollow Zara Larsson: \nhttp://www.instagram.com/zaralarsson \nhttps://www.facebook.com/ZaraLars",
+      "duration": 171,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=YGbo5huS2Yw",
+      "title": "Zara Larsson - Blue Moon (Live From London - YouTube Music Nights)",
+      "description": "Zara Larsson - Blue Moon (YouTube Live Performance)\n\n\"Midnight Sun\" available at: https://zaralarsson.lnk.to/MidnightSun\n\nFollow Zara Larsson: \nhttp://www.instagram.com/zaralarsson \nhttps://www.facebook.com/ZaraLarssonOfficial\nhttps://twitter.com/zaralars",
+      "duration": 176,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=Paddtn5IdCk",
+      "title": "Zara Larsson - Pretty Ugly (Official Music Video)",
+      "description": "Zara Larsson - Pretty Ugly (Official Music Video)\n\n\"Pretty Ugly\" available at: https://ZaraLarsson.lnk.to/PrettyUgly\n\nFollow Zara Larsson: \nhttp://www.instagram.com/zaralarsson \nhttps://www.facebook.com/ZaraLarssonOfficial\nhttps://twitter.com/zaralarsson\n",
+      "duration": 177,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=ZB600rRlPO8",
+      "title": "Zara Larsson - Crush (Official Music Video)",
+      "description": "Zara Larsson -  Crush (Official Video)\n\nCrush available at: https://ZaraLarsson.lnk.to/Crush\n\nFollow Zara Larsson: \nhttp://www.instagram.com/zaralarsson \nhttps://www.facebook.com/ZaraLarssonOfficial\nhttps://twitter.com/zaralarsson\nhttp://zaralarsson.se\nht",
+      "duration": 200,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=1u70RfA43Yg",
+      "title": "Zara Larsson - The Ambition (Live From London - YouTube Music Nights)",
+      "description": "Zara Larsson - The Ambition (YouTube Live Performance)\n\n\"Midnight Sun\" available at: https://zaralarsson.lnk.to/MidnightSun\n\nFollow Zara Larsson: \nhttp://www.instagram.com/zaralarsson \nhttps://www.facebook.com/ZaraLarssonOfficial\nhttps://twitter.com/zaral",
+      "duration": 250,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=A3Djk5evBKQ",
+      "title": "Zara Larsson - Saturn's Return (Live From London - YouTube Music Nights)",
+      "description": "Zara Larsson - Saturn's Return (YouTube Live Performance)\n\n\"Midnight Sun\" available at: https://zaralarsson.lnk.to/MidnightSun\n\nFollow Zara Larsson: \nhttp://www.instagram.com/zaralarsson \nhttps://www.facebook.com/ZaraLarssonOfficial\nhttps://twitter.com/za",
+      "duration": 233,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Pop"
+  ],
+  "styles": [],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Midnight Sun",
+      "duration": ""
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Blue Moon",
+      "duration": ""
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Pretty Ugly",
+      "duration": ""
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "Girl's Girl",
+      "duration": ""
+    },
+    {
+      "position": "A5",
+      "type_": "track",
+      "title": "Crush",
+      "duration": ""
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Saturn's Return",
+      "duration": ""
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Euro Summer",
+      "duration": ""
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Hot & Sexy",
+      "duration": ""
+    },
+    {
+      "position": "B4",
+      "type_": "track",
+      "title": "The Ambition",
+      "duration": ""
+    },
+    {
+      "position": "B5",
+      "type_": "track",
+      "title": "Puss Puss",
+      "duration": ""
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/QYKxmNuNxSMcFucr-OK80KhbhrROj_PDuPn4LYyLfc8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjI4/NzYtMzc5My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/QYKxmNuNxSMcFucr-OK80KhbhrROj_PDuPn4LYyLfc8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjI4/NzYtMzc5My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/EiXZlwEZNLKdJmNUrdqqhZsRLuZUwjztz4YIbmwF3lM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjI4/NzYtMzc5My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/al-FPNxbGhlx2nYtofjAA7ybsyjgkdnQZAkNeo5d55I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjI4/NzUtNjQyNS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/al-FPNxbGhlx2nYtofjAA7ybsyjgkdnQZAkNeo5d55I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjI4/NzUtNjQyNS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/NFDUa32KeulrVhoJiP2AyHU6nyUZ6M47_et4T-LW6B8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjI4/NzUtNjQyNS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/JbFV3lbnpsLhLHpnadwo3tfMZqdx4jOlqiJ5pWoOesY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjI4/NzYtNTI3NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/JbFV3lbnpsLhLHpnadwo3tfMZqdx4jOlqiJ5pWoOesY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjI4/NzYtNTI3NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/V4zmeDjtHNiauGIPflXCQ3plqHpnTS3H8lWlz5mKixA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjI4/NzYtNTI3NC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/8y2k7ALGm_bbayJeM5qimYyOkHY2rWIuILdgJbFJDWA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjMw/MzYtNDk3Ny5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/8y2k7ALGm_bbayJeM5qimYyOkHY2rWIuILdgJbFJDWA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjMw/MzYtNDk3Ny5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/ELqckSbYp0VVxWOSBYY6Z2keio912l4pyE9oNHysZuo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjMw/MzYtNDk3Ny5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/_ujdkOvc0nL031VX-UEFNc_RuwN_dogds1Ym04ZmZos/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjMw/MzYtNjY3MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/_ujdkOvc0nL031VX-UEFNc_RuwN_dogds1Ym04ZmZos/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjMw/MzYtNjY3MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/0fMHd3yYZjNnhxAg6VDmH2XpQAYgb7hs0klyEnXliPQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjMw/MzYtNjY3MC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/EiXZlwEZNLKdJmNUrdqqhZsRLuZUwjztz4YIbmwF3lM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/NjE5LTE3ODEwMjI4/NzYtMzc5My5qcGVn.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

@@ -1,0 +1,409 @@
+{
+  "id": 36895942,
+  "status": "Accepted",
+  "year": 2026,
+  "resource_url": "https://api.discogs.com/releases/36895942",
+  "uri": "https://www.discogs.com/release/36895942-Slayyyter-Wort-Girl-In-America",
+  "artists": [
+    {
+      "name": "Slayyyter",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 6821117,
+      "resource_url": "https://api.discogs.com/artists/6821117",
+      "thumbnail_url": "https://i.discogs.com/l2BF0TawgLN9yOKxppuFprKkDyuq6pxJNTrZj-SwKJk/rs:fit/g:sm/q:90/h:600/w:391/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY4MjEx/MTctMTc3NDcxOTk0/Ni0xNjUwLmpwZWc.jpeg"
+    }
+  ],
+  "artists_sort": "Slayyyter",
+  "labels": [
+    {
+      "name": "Columbia",
+      "catno": "19958419151",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 1866,
+      "resource_url": "https://api.discogs.com/labels/1866",
+      "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+    },
+    {
+      "name": "Records (11)",
+      "catno": "19958419151",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 1097844,
+      "resource_url": "https://api.discogs.com/labels/1097844",
+      "thumbnail_url": "https://i.discogs.com/wk9qAXhtxDJ_ImllrhSW1qpr90X2di1pJIJkXZuAdec/rs:fit/g:sm/q:90/h:465/w:534/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwOTc4/NDQtMTYyNzE0MTM2/Ni00NDcwLmpwZWc.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Slayyyter Enterprises LLC",
+      "catno": "",
+      "entity_type": "6",
+      "entity_type_name": "Licensed From",
+      "id": 4209372,
+      "resource_url": "https://api.discogs.com/labels/4209372"
+    },
+    {
+      "name": "Columbia Records",
+      "catno": "",
+      "entity_type": "10",
+      "entity_type_name": "Manufactured By",
+      "id": 93330,
+      "resource_url": "https://api.discogs.com/labels/93330",
+      "thumbnail_url": "https://i.discogs.com/Fc3xZhx0_ME57o2yl1RIZGPAFJ9ObzPwoRiCQdQyd5g/rs:fit/g:sm/q:90/h:117/w:328/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkzMzMw/LTE1MjY0ODU4MTgt/Mzk2Mi5qcGVn.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ],
+      "text": "Coke Bottle Clear"
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 3594,
+    "want": 613,
+    "rating": {
+      "count": 514,
+      "average": 4.89
+    },
+    "submitter": {
+      "username": "16jcantu",
+      "resource_url": "https://api.discogs.com/users/16jcantu"
+    },
+    "contributors": [
+      {
+        "username": "16jcantu",
+        "resource_url": "https://api.discogs.com/users/16jcantu"
+      },
+      {
+        "username": "Mylene-Clouseau",
+        "resource_url": "https://api.discogs.com/users/Mylene-Clouseau"
+      },
+      {
+        "username": "idratherbereading",
+        "resource_url": "https://api.discogs.com/users/idratherbereading"
+      },
+      {
+        "username": "nighttimemytime",
+        "resource_url": "https://api.discogs.com/users/nighttimemytime"
+      },
+      {
+        "username": "analogapp.co",
+        "resource_url": "https://api.discogs.com/users/analogapp.co"
+      },
+      {
+        "username": "brandon_mikeal",
+        "resource_url": "https://api.discogs.com/users/brandon_mikeal"
+      },
+      {
+        "username": "njcollects",
+        "resource_url": "https://api.discogs.com/users/njcollects"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2026-03-27T10:49:36-07:00",
+  "date_changed": "2026-09-20T16:12:55-07:00",
+  "num_for_sale": 33,
+  "lowest_price": 30,
+  "master_id": 4177076,
+  "master_url": "https://api.discogs.com/masters/4177076",
+  "title": "Wor$t Girl In America",
+  "country": "US",
+  "released": "2026-03-27",
+  "notes": "Gatefold with Insert. Coke Bottle Clear.\n\nTracks listed sequentially from 1 to 14 on release.",
+  "released_formatted": "27 Mar 2026",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "199584191515"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=il6M_cclPHk",
+      "title": "Slayyyter - WOR$T GIRL IN AMERICA (OFFICIAL ALBUM TRAILER)",
+      "description": "Pre-Save “WOR$T GIRL IN AMERICA” out 3/27: https://slayyyter.lnk.to/WGIA\n\nFOLLOW $LAYYYTER:\nInstagram: https://www.instagram.com/slayyyter/\nTikTok: https://www.tiktok.com/@slayyyter\nX: https://x.com/slayyyter\nFacebook: https://www.facebook.com/slayyyter/\n",
+      "duration": 60,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=3sfk5MQ9XQk",
+      "title": "Slayyyter - $T. LOSER (Official Video)",
+      "description": "Official Video for “$T. LOSER” by Slayyyter \n \n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nDIRECTED BY SLAYYYTER\nCINEMATOGRAPHY + EDITING BY KAITLYN MURO\n\nFOLLOW $LAYYYTER: \nInstagram: https://www.instagram.com/slayyyter/\nTikTok: https",
+      "duration": 216,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=YlL802lNarY",
+      "title": "Slayyyter - WHAT IS IT LIKE, TO BE LIKED? (Official Video)",
+      "description": "Official Video for “WHAT IS IT LIKE, TO BE LIKED?” by Slayyyter \n \n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nDIRECTED BY SLAYYYTER\nCINEMATOGRAPHY + EDITING BY KAITLYN MURO\n\nFOLLOW $LAYYYTER: \nInstagram: https://www.instagram.com/slay",
+      "duration": 139,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=t3jBDhnhS8U",
+      "title": "Slayyyter - GAS STATION (Official Video)",
+      "description": "Official Video for “GAS STATION” by Slayyyter \n \n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nDIRECTED BY SLAYYYTER\nCINEMATOGRAPHY + EDITING BY KAITLYN MURO\n\nFOLLOW $LAYYYTER: \nInstagram: https://www.instagram.com/slayyyter/\nTikTok: htt",
+      "duration": 218,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=5Ob4E1W3g7o",
+      "title": "Slayyyter - I'M ACTUALLY KINDA FAMOUS (Official Video)",
+      "description": "Official Video for “I'M ACTUALLY KINDA FAMOUS” by Slayyyter \n \n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nDIRECTED BY SLAYYYTER\nCINEMATOGRAPHY + EDITING BY KAITLYN MURO\n\nFOLLOW $LAYYYTER: \nInstagram: https://www.instagram.com/slayyyte",
+      "duration": 187,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=0-nfnW9hl8o",
+      "title": "Slayyyter - BRITTANY MURPHY. (Official Visualizer)",
+      "description": "Official Visualizer for “BRITTANY MURPHY.” by Slayyyter \n \n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nDIRECTED BY SLAYYYTER\nCINEMATOGRAPHY + EDITING BY KAITLYN MURO\n\nFOLLOW $LAYYYTER: \nInstagram: https://www.instagram.com/slayyyter/\nT",
+      "duration": 225,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=Q1-fHCyOAxM",
+      "title": "Slayyyter - *PRAYER* (Official Video)",
+      "description": "Official Video for “*PRAYER*” by Slayyyter \n \n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nDIRECTED BY SLAYYYTER\nCINEMATOGRAPHY + EDITING BY KAITLYN MURO\n\nFOLLOW $LAYYYTER: \nInstagram: https://www.instagram.com/slayyyter/\nTikTok: https:",
+      "duration": 38,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=3DriW4DLzY8",
+      "title": "Slayyyter - OLD FLING$ (Official Video)",
+      "description": "Official Video for “OLD FLING$” by Slayyyter \n \n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nDIRECTED BY SLAYYYTER\nCINEMATOGRAPHY + EDITING BY KAITLYN MURO\n\nFOLLOW $LAYYYTER: \nInstagram: https://www.instagram.com/slayyyter/\nTikTok: http",
+      "duration": 218,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=hkmQyOhvKmo",
+      "title": "Slayyyter - UNKNOWN LOVERZ (Official Video)",
+      "description": "Official Video for “UNKNOWN LOVERZ” by Slayyyter \n \n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nDIRECTED BY SLAYYYTER\nCINEMATOGRAPHY + EDITING BY KAITLYN MURO\n\nFOLLOW $LAYYYTER: \nInstagram: https://www.instagram.com/slayyyter/\nTikTok: ",
+      "duration": 199,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=0W-N1DqpmiM",
+      "title": "Slayyyter - DANCE... (Official Video)",
+      "description": "Official Video for “DANCE…” by Slayyyter \n \nListen & Download “DANCE….” out now: https://slayyyter.lnk.to/DANCE\n\n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nCREDIT$:\nDIRECTED BY SLAYYYTER\nEXECUTIVE PRODUCED BY JAMES TRESCO\nCINEMATOGRAP",
+      "duration": 288,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=TZCE6PfaUWA",
+      "title": "Slayyyter - CRANK (Official Video)",
+      "description": "Official Video for “CRANK\" by Slayyyter \n \nListen & Download “CRANK” out now: https://slayyyter.lnk.to/CRANK\n\n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nCREDIT$: \nDIRECTOR: SLAYYYTER  \nDP/EDITOR: KAITLYN MURO\nEXECUTIVE PRODUCER$: ALEX",
+      "duration": 187,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=rg1CEKM0nd0",
+      "title": "Slayyyter - OLD TECHNOLOGY (Official Video)",
+      "description": "Official Video for “OLD TECHNOLOGY” by Slayyyter \n \nListen & Download “OLD TECHNOLOGY” out now: https://slayyyter.lnk.to/OLDTECHNOLOGY\n\n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nDIRECTED BY SLAYYYTER\nSHOT AND EDITED BY KAITLYN MURO\n\n",
+      "duration": 192,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=6BSDhyojoHQ",
+      "title": "Slayyyter - YES GODDD (Official Video)",
+      "description": "Official Video for “YES GODDD” by Slayyyter \n \n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nDIRECTED BY SLAYYYTER\nCINEMATOGRAPHY + EDITING BY KAITLYN MURO\n\nFOLLOW $LAYYYTER:\nInstagram: https://www.instagram.com/slayyyter/\nTikTok: https:",
+      "duration": 160,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=hhvW8qB-W3M",
+      "title": "Slayyyter - BEAT UP CHANEL$ (Official Video)",
+      "description": "Official Video for “BEAT UP CHANEL$\" by Slayyyter \n \nListen & Download “BEAT UP CHANEL$” out now: https://slayyyter.lnk.to/BEATUPCHANELS\n\n‘WOR$T GIRL IN AMERICA’ out now: https://slayyyter.lnk.to/WGIA\n\nDirected by: Slayyyter, Hannah De Vries\nCreative Dire",
+      "duration": 218,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=EAxr8tqvw1A",
+      "title": "Slayyyter - DANCE... (CHOREO EDIT)",
+      "description": "CHOREO EDIT for “DANCE…” by Slayyyter out now: https://slayyyter.lnk.to/DANCE\n\nPre-Save “WOR$T GIRL IN AMERICA” out 3/27: https://slayyyter.lnk.to/WGIA\n\nCREDIT$: \nDIRECTED BY SLAYYYTER\nEXECUTIVE PRODUCED BY JAMES TRESCO\nCINEMATOGRAPHY BY ELI LEIBOW\nPRODUC",
+      "duration": 237,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Electronic",
+    "Pop"
+  ],
+  "styles": [
+    "Electro House",
+    "Electroclash",
+    "Dance-pop",
+    "Electro",
+    "Industrial",
+    "Synthpunk"
+  ],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Dance",
+      "duration": ""
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Beat Up Chanel$",
+      "duration": ""
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Cannibalism!",
+      "duration": ""
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "Old Technology",
+      "duration": ""
+    },
+    {
+      "position": "A5",
+      "type_": "track",
+      "title": "Crank",
+      "duration": ""
+    },
+    {
+      "position": "A6",
+      "type_": "track",
+      "title": "Gas Station",
+      "duration": ""
+    },
+    {
+      "position": "A7",
+      "type_": "track",
+      "title": "Yes Goddd",
+      "duration": ""
+    },
+    {
+      "position": "B8",
+      "type_": "track",
+      "title": "Unknown Loverz",
+      "duration": ""
+    },
+    {
+      "position": "B9",
+      "type_": "track",
+      "title": "Old Fling$",
+      "duration": ""
+    },
+    {
+      "position": "B10",
+      "type_": "track",
+      "title": "I'm Actually Kinda Famous",
+      "duration": ""
+    },
+    {
+      "position": "B11",
+      "type_": "track",
+      "title": "$t. Loser",
+      "duration": ""
+    },
+    {
+      "position": "B12",
+      "type_": "track",
+      "title": "\tWhat Is It Like, To Be Liked?",
+      "duration": ""
+    },
+    {
+      "position": "B13",
+      "type_": "track",
+      "title": "*Prayer*",
+      "duration": ""
+    },
+    {
+      "position": "B14",
+      "type_": "track",
+      "title": "Brittany Murphy.",
+      "duration": ""
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/63J5rD08lwEBE5ZoAMcjYMzwSp_IdTuOaJqrQYfhCeo/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3ODg5MTU2/NzgtODMxMS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/63J5rD08lwEBE5ZoAMcjYMzwSp_IdTuOaJqrQYfhCeo/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3ODg5MTU2/NzgtODMxMS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/uWeqbhLaEqaUhmi4SQGNuV7SJTWAY-m8SjUm12jtMTs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3ODg5MTU2/NzgtODMxMS5qcGVn.jpeg",
+      "width": 597,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/QjsFiv9TDZjGrM1dhQUE-mYSo-b4Ea7vui8LlFuW09c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtNjQ4OS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/QjsFiv9TDZjGrM1dhQUE-mYSo-b4Ea7vui8LlFuW09c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtNjQ4OS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/6d_HbuKvuZ6LpR_7LeFZUm8wiCaAfsk0GRh3RvfJVq0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtNjQ4OS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/oZDP8C-mQR8co3DAO_ImOfwfKOx7XJtK7O9Q9AmoRw4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtMTQ0My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/oZDP8C-mQR8co3DAO_ImOfwfKOx7XJtK7O9Q9AmoRw4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtMTQ0My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/z4JE_hnNMAE6X-h9HGXD9dw0ckiwb_plsCrBbbO2xf0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtMTQ0My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/0rwO-Yav0MoWAzJUAcoVaTU3lj5kxAp_KsmQ_0PqJ9s/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3ODg5MTU2/NzctOTA0Mi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/0rwO-Yav0MoWAzJUAcoVaTU3lj5kxAp_KsmQ_0PqJ9s/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3ODg5MTU2/NzctOTA0Mi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/-lFKmsy5-QAeE8u70SZbwdtQfCSmRdCi9zvIM47JIDo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3ODg5MTU2/NzctOTA0Mi5qcGVn.jpeg",
+      "width": 600,
+      "height": 597
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/vdVe2xRjwcVls2zbtcz15ETEr425RTEZKVZOPvXtsuo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtNjU0NS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/vdVe2xRjwcVls2zbtcz15ETEr425RTEZKVZOPvXtsuo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtNjU0NS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/FlUgKhvYRBc8dSi2y0fDFv1hdgytPjkT-6x1Ee6r9W0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtNjU0NS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/fvFvqDSPT1UhgI29dhFqFFZJhpRQZNw2Ivw4xkN_iFg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtODA3My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/fvFvqDSPT1UhgI29dhFqFFZJhpRQZNw2Ivw4xkN_iFg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtODA3My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/RUAm1qi1PwbEseV1hiIFvAaIku7bA3J0q1VXFfpx5Js/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtODA3My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/CKEs_Oc6gZeE-dqoLXKsSqgJ7XPhTARmAE_IPulHvj4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtMzM5My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/CKEs_Oc6gZeE-dqoLXKsSqgJ7XPhTARmAE_IPulHvj4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtMzM5My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/H_MlVwupQIOX5BZ47rqw0CfcPfaKGGb6sW80CPZpWO0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtMzM5My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/zGFXeJcNVoqWkis0GZxrzNNlU-tJmNvSlYwU2yxHZyc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtODE4Ny5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/zGFXeJcNVoqWkis0GZxrzNNlU-tJmNvSlYwU2yxHZyc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtODE4Ny5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/pZG4R0UMaCWOBMSaMP7i-CufY8anljrRD8Sz2m9KjxY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3NzQ2MzM3/NzgtODE4Ny5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/uWeqbhLaEqaUhmi4SQGNuV7SJTWAY-m8SjUm12jtMTs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODk1/OTQyLTE3ODg5MTU2/NzgtODMxMS5qcGVn.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

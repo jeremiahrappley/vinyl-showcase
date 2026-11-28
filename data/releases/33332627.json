@@ -1,0 +1,480 @@
+{
+  "id": 33332627,
+  "status": "Accepted",
+  "year": 2025,
+  "resource_url": "https://api.discogs.com/releases/33332627",
+  "uri": "https://www.discogs.com/release/33332627-Lady-Gaga-Mayhem",
+  "artists": [
+    {
+      "name": "Lady Gaga",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 1103159,
+      "resource_url": "https://api.discogs.com/artists/1103159",
+      "thumbnail_url": "https://i.discogs.com/7fKI9gTLk8SjvmEoazkFu1QC-bSmKRvC3gc0seURp0g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMDMx/NTktMTc0MTUyMTky/MS03NzU0LmpwZWc.jpeg"
+    }
+  ],
+  "artists_sort": "Lady Gaga",
+  "labels": [
+    {
+      "name": "Interscope Records",
+      "catno": "602475451082",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 2311,
+      "resource_url": "https://api.discogs.com/labels/2311",
+      "thumbnail_url": "https://i.discogs.com/58MHEZ0kBRytN0Ivvqvnirp57RFfiqWh1YGJLsn62ec/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMTEt/MTUxNzAxMTEyMy00/NjEwLmpwZWc.jpeg"
+    },
+    {
+      "name": "Streamline Records",
+      "catno": "602475451082",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 122077,
+      "resource_url": "https://api.discogs.com/labels/122077",
+      "thumbnail_url": "https://i.discogs.com/iQymr-QO9BXL4y2lTJf5KpgRnUz2W4wkDCgEpeeql6A/rs:fit/g:sm/q:90/h:111/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMjA3/Ny0xMzE3MTQyNDMz/LnBuZw.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Interscope Records",
+      "catno": "",
+      "entity_type": "13",
+      "entity_type_name": "Phonographic Copyright (p)",
+      "id": 2311,
+      "resource_url": "https://api.discogs.com/labels/2311",
+      "thumbnail_url": "https://i.discogs.com/58MHEZ0kBRytN0Ivvqvnirp57RFfiqWh1YGJLsn62ec/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMTEt/MTUxNzAxMTEyMy00/NjEwLmpwZWc.jpeg"
+    },
+    {
+      "name": "Interscope Records",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 2311,
+      "resource_url": "https://api.discogs.com/labels/2311",
+      "thumbnail_url": "https://i.discogs.com/58MHEZ0kBRytN0Ivvqvnirp57RFfiqWh1YGJLsn62ec/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMTEt/MTUxNzAxMTEyMy00/NjEwLmpwZWc.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP"
+      ]
+    },
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Single Sided",
+        "Etched"
+      ]
+    },
+    {
+      "name": "All Media",
+      "qty": "1",
+      "descriptions": [
+        "Album"
+      ]
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 2309,
+    "want": 344,
+    "rating": {
+      "count": 254,
+      "average": 4.77
+    },
+    "submitter": {
+      "username": "VinylVeritasStore",
+      "resource_url": "https://api.discogs.com/users/VinylVeritasStore"
+    },
+    "contributors": [
+      {
+        "username": "VinylVeritasStore",
+        "resource_url": "https://api.discogs.com/users/VinylVeritasStore"
+      },
+      {
+        "username": "myvinyldiscography",
+        "resource_url": "https://api.discogs.com/users/myvinyldiscography"
+      },
+      {
+        "username": "idratherbereading",
+        "resource_url": "https://api.discogs.com/users/idratherbereading"
+      },
+      {
+        "username": "tji",
+        "resource_url": "https://api.discogs.com/users/tji"
+      },
+      {
+        "username": "Ivo94",
+        "resource_url": "https://api.discogs.com/users/Ivo94"
+      },
+      {
+        "username": "VinylsLove",
+        "resource_url": "https://api.discogs.com/users/VinylsLove"
+      },
+      {
+        "username": "jadons21",
+        "resource_url": "https://api.discogs.com/users/jadons21"
+      },
+      {
+        "username": "deacon_07",
+        "resource_url": "https://api.discogs.com/users/deacon_07"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 3,
+  "date_added": "2025-03-06T13:50:25-08:00",
+  "date_changed": "2026-06-14T08:12:15-07:00",
+  "num_for_sale": 42,
+  "lowest_price": 20,
+  "master_id": 3772997,
+  "master_url": "https://api.discogs.com/masters/3772997",
+  "title": "Mayhem",
+  "country": "US",
+  "released": "2025-03-07",
+  "released_formatted": "07 Mar 2025",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "602475451082"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=BPV9Fv30POc",
+      "title": "Lady Gaga - Disease (Side A) (Vinyl Play)",
+      "description": "Lady Gaga - Mayhem\nLabel: Interscope Records – 602478822049, Streamline Records – 602478822049\nFormat: Vinyl, LP, Clear With Split Orange And Black Liquid Fill, Vinyl, LP, Single Sided, Etched, Orange Translucent [Neon Orange] All Media, Album, Reissue\nCo",
+      "duration": 229,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=vBynw9Isr28",
+      "title": "Lady Gaga - Abracadabra (Official Music Video)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com\n \nDirected by Lady Gaga, Parris Goebel and Bethany Vargas\n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga\nInstagram: https://www.instagram.com/ladygaga\nTikTok: https://www.tiktok.com/@ladygaga\nTwitter: ht",
+      "duration": 270,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=fmC6b6_ovZY",
+      "title": "Lady Gaga - Disease (Official Music Video)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga  \nInstagram: https://www.instagram.com/ladygaga  \nTikTok: https://www.tiktok.com/@ladygaga  \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.yo",
+      "duration": 262,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=kPa7bsKwL-c",
+      "title": "Lady Gaga, Bruno Mars - Die With A Smile (Official Music Video)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nListen to “Die With A Smile”, song and video out now: http://GagaMars.lnk.to/DieWithASmile \n \nDirected by Daniel Ramos & Bruno Mars\n \nFollow Lady Gaga: \nFacebook: https://www.facebook.com/ladygaga  \nInstagram: https:/",
+      "duration": 253,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=tep9uGsVzK4",
+      "title": "Lady Gaga - Garden Of Eden (Official Audio)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga \nInstagram: https://www.instagram.com/ladygaga \nTikTok: https://www.tiktok.com/@ladygaga \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.youtu",
+      "duration": 240,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=tDZ6bi-YguU",
+      "title": "Lady Gaga - Perfect Celebrity (Official Audio)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga \nInstagram: https://www.instagram.com/ladygaga \nTikTok: https://www.tiktok.com/@ladygaga \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.youtu",
+      "duration": 230,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=xGaZBfJOyAc",
+      "title": "Lady Gaga - The Dead Dance (Official Music Video)",
+      "description": "DO THE DEAD DANCE \nhttps://LadyGaga.lnk.to/TheDeadDance\n\nDirected by: Tim Burton\nExecutive Produced by: Lady Gaga, Michael Polansky\nProduced by: Tim Burton, Natalie Testa, Bobby Campbell\nProduction produced by: The Roots\nChoreography by: Parris Goebel fea",
+      "duration": 287,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=nYvGBTokKRs",
+      "title": "Can’t Stop the High",
+      "description": "Provided to YouTube by Universal Music Group\n\nCan’t Stop the High · Lady Gaga\n\nMAYHEM\n\n℗ 2025 Interscope Records\n\nReleased on: 2025-09-01\n\nComposer Lyricist, Producer: Lady Gaga\nComposer Lyricist, Producer: Andrew Watt\nDrumprogrammer, Producer, Bassprogra",
+      "duration": 212,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=tQHLIRCcfio",
+      "title": "Lady Gaga - Vanish Into You (Official Audio)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga \nInstagram: https://www.instagram.com/ladygaga \nTikTok: https://www.tiktok.com/@ladygaga \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.youtu",
+      "duration": 246,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=No_avjkyTLo",
+      "title": "Lady Gaga - Killah (feat. Gesaffelstein) [Official Audio]",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga \nInstagram: https://www.instagram.com/ladygaga \nTikTok: https://www.tiktok.com/@ladygaga \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.youtu",
+      "duration": 211,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=xWS0aRqzP6E",
+      "title": "Lady Gaga - Zombieboy (Official Audio)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga \nInstagram: https://www.instagram.com/ladygaga \nTikTok: https://www.tiktok.com/@ladygaga \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.youtu",
+      "duration": 214,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=tDwm4PdoYPw",
+      "title": "Lady Gaga - LoveDrug (Official Audio)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga \nInstagram: https://www.instagram.com/ladygaga \nTikTok: https://www.tiktok.com/@ladygaga \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.youtu",
+      "duration": 194,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=Nd_M9A5xFlY",
+      "title": "Lady Gaga - How Bad Do U Want Me (Official Audio)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga \nInstagram: https://www.instagram.com/ladygaga \nTikTok: https://www.tiktok.com/@ladygaga \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.youtu",
+      "duration": 239,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=BeUOuvJEaBM",
+      "title": "Lady Gaga - Don't Call Tonight (Official Audio)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga \nInstagram: https://www.instagram.com/ladygaga \nTikTok: https://www.tiktok.com/@ladygaga \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.youtu",
+      "duration": 226,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=5mL2GUt6z64",
+      "title": "Kill For Love",
+      "description": "Provided to YouTube by Universal Music Group\n\nKill For Love · Lady Gaga\n\nMAYHEM\n\n℗ 2025 Interscope Records\n\nReleased on: 2025-09-01\n\nProducer, Composer Lyricist: Lady Gaga\nComposer Lyricist, Producer: Andrew Watt\nDrumprogrammer, Producer, Bassprogrammer: ",
+      "duration": 247,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=LJEED4n1dP4",
+      "title": "Lady Gaga - Shadow Of A Man (Official Audio)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga \nInstagram: https://www.instagram.com/ladygaga \nTikTok: https://www.tiktok.com/@ladygaga \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.youtu",
+      "duration": 201,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=GMIIpxW-7Zw",
+      "title": "Lady Gaga - The Beast (Official Audio)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga \nInstagram: https://www.instagram.com/ladygaga \nTikTok: https://www.tiktok.com/@ladygaga \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.youtu",
+      "duration": 235,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=n5hOtLKGtdw",
+      "title": "Lady Gaga - Blade Of Grass (Official Audio)",
+      "description": "MAYHEM OUT NOW\nhttp://ladygaga.com \n \nFollow Lady Gaga:\nFacebook: https://www.facebook.com/ladygaga \nInstagram: https://www.instagram.com/ladygaga \nTikTok: https://www.tiktok.com/@ladygaga \nTwitter: https://twitter.com/ladygaga \nYouTube: https://www.youtu",
+      "duration": 258,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Electronic",
+    "Rock",
+    "Funk / Soul",
+    "Pop"
+  ],
+  "styles": [
+    "Dance-pop",
+    "Electro",
+    "Synth-pop",
+    "Art Rock",
+    "Nu-Disco",
+    "Ballad"
+  ],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Disease",
+      "duration": ""
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Abracadabra",
+      "duration": ""
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Garden Of Eden",
+      "duration": ""
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "Perfect Celebrity",
+      "duration": ""
+    },
+    {
+      "position": "A5",
+      "type_": "track",
+      "title": "Vanish Into You",
+      "duration": ""
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Killah",
+      "extraartists": [
+        {
+          "name": "Gesaffelstein",
+          "anv": "",
+          "join": "",
+          "role": "Featuring [Ft.]",
+          "tracks": "",
+          "id": 1067369,
+          "resource_url": "https://api.discogs.com/artists/1067369"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Zombieboy",
+      "duration": ""
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Lovedrug",
+      "duration": ""
+    },
+    {
+      "position": "B4",
+      "type_": "track",
+      "title": "How Bad Do U Want Me",
+      "duration": ""
+    },
+    {
+      "position": "B5",
+      "type_": "track",
+      "title": "Don't Call Tonight",
+      "duration": ""
+    },
+    {
+      "position": "C1",
+      "type_": "track",
+      "title": "Shadow Of A Man",
+      "duration": ""
+    },
+    {
+      "position": "C2",
+      "type_": "track",
+      "title": "The Beast",
+      "duration": ""
+    },
+    {
+      "position": "C3",
+      "type_": "track",
+      "title": "Blade Of Grass",
+      "duration": ""
+    },
+    {
+      "position": "C4",
+      "type_": "track",
+      "title": "Die With A Smile",
+      "extraartists": [
+        {
+          "name": "Bruno Mars",
+          "anv": "",
+          "join": "",
+          "role": "Featuring [With]",
+          "tracks": "",
+          "id": 1357693,
+          "resource_url": "https://api.discogs.com/artists/1357693"
+        }
+      ],
+      "duration": ""
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/90-PLwNLXyC7xpXMB_kWx4zQk47WSbjsxz6eBmp3XKc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/NjMtNTkzOC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/90-PLwNLXyC7xpXMB_kWx4zQk47WSbjsxz6eBmp3XKc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/NjMtNTkzOC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/9r-YPG5Evu8FUiU8Fdw11i1UrXpBYRNnkQL3BtM38MA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/NjMtNTkzOC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/vyRzjW39KIRyioyIgxkPUK_8joD3iFGRRF-J4rkhU6g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/NjItNTY4Mi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/vyRzjW39KIRyioyIgxkPUK_8joD3iFGRRF-J4rkhU6g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/NjItNTY4Mi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/oxraB8stNQ14Ekj2J1Y2vsfu8v_rv76oo-_eVrD0wOg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/NjItNTY4Mi5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/p4-oloD_G5sXPq4OEY_E1yK5LhZUwmfgbFOM01Esf_4/rs:fit/g:sm/q:90/h:554/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/NjItNzQwOC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/p4-oloD_G5sXPq4OEY_E1yK5LhZUwmfgbFOM01Esf_4/rs:fit/g:sm/q:90/h:554/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/NjItNzQwOC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/3D9uKejN-7Y1Ru4Cv5KcFsrIPnwp369vJip1My6iWXM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/NjItNzQwOC5qcGVn.jpeg",
+      "width": 600,
+      "height": 554
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/BDW9s6pZO1EODftGd2hqlbTQKGNpSyFo5yfxWDCNx9k/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/MjAtODg2Ny5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/BDW9s6pZO1EODftGd2hqlbTQKGNpSyFo5yfxWDCNx9k/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/MjAtODg2Ny5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/7uLi77qoCx_jhg1LjeLcKIFgt8NfwXftkfeO956yAeQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/MjAtODg2Ny5qcGVn.jpeg",
+      "width": 600,
+      "height": 544
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/NWczsfoWAGMLXsHEoiw2qKYtttLUDs6PHRDbA9TH1Uk/rs:fit/g:sm/q:90/h:547/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/OTAtMzg2MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/NWczsfoWAGMLXsHEoiw2qKYtttLUDs6PHRDbA9TH1Uk/rs:fit/g:sm/q:90/h:547/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/OTAtMzg2MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/wr8MShRbsc3GAyIf2NUDAUKz3lx9Xe1SVmCHSplXsRA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/OTAtMzg2MC5qcGVn.jpeg",
+      "width": 600,
+      "height": 547
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/S0jUMcXWAyAOkyxZ7Qm10kUyO2PWL-BwJVbM7nrL9Ww/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/NzQtOTkyOS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/S0jUMcXWAyAOkyxZ7Qm10kUyO2PWL-BwJVbM7nrL9Ww/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/NzQtOTkyOS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/dMyHzfg2ON2CyyN8oI03GibpU1S9TyEtM0ObXzyUpJk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/NzQtOTkyOS5qcGVn.jpeg",
+      "width": 600,
+      "height": 529
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/lNrvxxHbVpgBU1zE3JiDNWGWvvLMkdtgbSp5-yOmvak/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/NTgtNDY2OC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/lNrvxxHbVpgBU1zE3JiDNWGWvvLMkdtgbSp5-yOmvak/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/NTgtNDY2OC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/wRWOxBw1myYBQwg7qLbcDbbrJF9TTu3sKRwrFN9To2I/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/NTgtNDY2OC5qcGVn.jpeg",
+      "width": 600,
+      "height": 552
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/iEtBzl_8M8hEQJ0SlfRXJZN_37g-o1rkClxUH1_Wpk8/rs:fit/g:sm/q:90/h:551/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/MzQtODMzNC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/iEtBzl_8M8hEQJ0SlfRXJZN_37g-o1rkClxUH1_Wpk8/rs:fit/g:sm/q:90/h:551/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/MzQtODMzNC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/rRRBXkY6L_q6YEekxrqCP_yQj1Es-EiRQOvHsKk2JJw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk3/MzQtODMzNC5qcGVn.jpeg",
+      "width": 600,
+      "height": 551
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/eS-IMcSlMCavybx5TxRjE4o-zrd_ZMb8G5uLxFTSZPY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3NDEyOTg2/MzMtMTMzMi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/eS-IMcSlMCavybx5TxRjE4o-zrd_ZMb8G5uLxFTSZPY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3NDEyOTg2/MzMtMTMzMi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/6513fhTB3hslPSjA43VYbeAoQqRc8cewqgMlYx6wGQA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3NDEyOTg2/MzMtMTMzMi5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/9r-YPG5Evu8FUiU8Fdw11i1UrXpBYRNnkQL3BtM38MA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzMy/NjI3LTE3ODE0NDk4/NjMtNTkzOC5qcGVn.jpeg",
+  "estimated_weight": 460,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}
