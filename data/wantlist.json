@@ -5075,6 +5075,63 @@
     "notes": ""
   },
   {
+    "id": 39079319,
+    "resource_url": "https://api.discogs.com/users/jrappley/wants/39079319",
+    "date_added": "2026-12-05T05:50:51-08:00",
+    "basic_information": {
+      "id": 39079319,
+      "master_id": 4406882,
+      "master_url": "https://api.discogs.com/masters/4406882",
+      "resource_url": "https://api.discogs.com/releases/39079319",
+      "title": "Aether",
+      "year": 2026,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "descriptions": [
+            "12\"",
+            "Album"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "name": "Gorgon City",
+          "anv": "",
+          "join": "",
+          "role": "",
+          "tracks": "",
+          "id": 3252998,
+          "resource_url": "https://api.discogs.com/artists/3252998"
+        }
+      ],
+      "labels": [
+        {
+          "name": "REALM Records (5)",
+          "catno": "RLM 235",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 1342547,
+          "resource_url": "https://api.discogs.com/labels/1342547"
+        }
+      ],
+      "thumb": "",
+      "cover_image": "",
+      "genres": [
+        "Electronic"
+      ],
+      "styles": [
+        "House",
+        "Tech House",
+        "UK Garage",
+        "Speed Garage"
+      ]
+    },
+    "rating": 0,
+    "notes": ""
+  },
+  {
     "id": 20059183,
     "resource_url": "https://api.discogs.com/users/jrappley/wants/20059183",
     "date_added": "2025-02-25T14:28:49-08:00",
