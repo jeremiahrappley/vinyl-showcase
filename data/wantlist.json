@@ -160,10 +160,7 @@
         "Electronic"
       ],
       "styles": [
-        "Techno",
-        "IDM",
-        "Experimental",
-        "Ambient"
+        "IDM"
       ]
     },
     "rating": 0,
@@ -5116,8 +5113,8 @@
           "resource_url": "https://api.discogs.com/labels/1342547"
         }
       ],
-      "thumb": "",
-      "cover_image": "",
+      "thumb": "https://i.discogs.com/qCb5KrtSR24Hqnx3mbqhoen1x3gtgUq3dQ6hEpvxH-U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDc5/MzE5LTE3OTUwOTg5/MzktNTYyNi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/KFqFCUC5cLL-7BsmdQyw5Ud9QOdiFtiyP7YNbTkKozg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDc5/MzE5LTE3OTUwOTg5/MzktNTYyNi5qcGVn.jpeg",
       "genres": [
         "Electronic"
       ],
