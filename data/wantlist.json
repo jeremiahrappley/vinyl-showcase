@@ -160,7 +160,10 @@
         "Electronic"
       ],
       "styles": [
-        "IDM"
+        "Techno",
+        "IDM",
+        "Experimental",
+        "Ambient"
       ]
     },
     "rating": 0,
@@ -569,6 +572,61 @@
         "Hip Hop"
       ],
       "styles": []
+    },
+    "rating": 0,
+    "notes": ""
+  },
+  {
+    "id": 34638346,
+    "resource_url": "https://api.discogs.com/users/jrappley/wants/34638346",
+    "date_added": "2026-12-23T18:43:47-08:00",
+    "basic_information": {
+      "id": 34638346,
+      "master_id": 3919786,
+      "master_url": "https://api.discogs.com/masters/3919786",
+      "resource_url": "https://api.discogs.com/releases/34638346",
+      "title": "Chemistry",
+      "year": 2025,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "descriptions": [
+            "LP",
+            "Album"
+          ],
+          "text": "Translucent Red, 180g"
+        }
+      ],
+      "artists": [
+        {
+          "name": "Chris Lake",
+          "anv": "",
+          "join": "",
+          "role": "",
+          "tracks": "",
+          "id": 34932,
+          "resource_url": "https://api.discogs.com/artists/34932"
+        }
+      ],
+      "labels": [
+        {
+          "name": "Black Book",
+          "catno": "BBLP01B",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 1539572,
+          "resource_url": "https://api.discogs.com/labels/1539572"
+        }
+      ],
+      "thumb": "https://i.discogs.com/G0_dGCO-DSaSZoowMiW8Dl8Xs-fH5pOxch1HKbnAGVo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjM4/MzQ2LTE3NTM2MTQw/NTQtOTYzMy5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/xLtFuMC6939ROE_Fuvbkg_-VdL88ppRz4Yq24v3M3js/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjM4/MzQ2LTE3NTM2MTQw/NTQtOTYzMy5qcGVn.jpeg",
+      "genres": [
+        "Electronic"
+      ],
+      "styles": [
+        "House"
+      ]
     },
     "rating": 0,
     "notes": ""
