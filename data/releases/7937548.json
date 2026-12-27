@@ -1,0 +1,1874 @@
+{
+  "id": 7937548,
+  "status": "Accepted",
+  "year": 2015,
+  "resource_url": "https://api.discogs.com/releases/7937548",
+  "uri": "https://www.discogs.com/release/7937548-Bryson-Tiller-Trapsoul",
+  "artists": [
+    {
+      "name": "Bryson Tiller",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 4186500,
+      "resource_url": "https://api.discogs.com/artists/4186500",
+      "thumbnail_url": "https://i.discogs.com/ZrQ-lg4IHlO7nCncCQ5FJiwWiI9sdL9db5og1AjReb8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQxODY1/MDAtMTUxMzkwMzU4/Mi0xMzUxLmpwZWc.jpeg"
+    }
+  ],
+  "artists_sort": "Bryson Tiller",
+  "labels": [
+    {
+      "name": "RCA",
+      "catno": "88875-15119-1",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 895,
+      "resource_url": "https://api.discogs.com/labels/895",
+      "thumbnail_url": "https://i.discogs.com/q-zL2IXAAZL18V9Ova8MTy7NXCoGMloDEKM1yaHpays/rs:fit/g:sm/q:90/h:287/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5NS0x/NzY4MDgxMjYxLTMw/NDIuanBlZw.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Nashville Record Productions",
+      "catno": "",
+      "entity_type": "30",
+      "entity_type_name": "Lacquer Cut At",
+      "id": 301710,
+      "resource_url": "https://api.discogs.com/labels/301710",
+      "thumbnail_url": "https://i.discogs.com/IcalAteMbdmR9J0RZL7DNIgwoUFgumvzbzqKsx9Rve4/rs:fit/g:sm/q:90/h:253/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwMTcx/MC0xNjQwMzg4MTcx/LTYwMzAuanBlZw.jpeg"
+    },
+    {
+      "name": "United Record Pressing",
+      "catno": "",
+      "entity_type": "17",
+      "entity_type_name": "Pressed By",
+      "id": 238322,
+      "resource_url": "https://api.discogs.com/labels/238322",
+      "thumbnail_url": "https://i.discogs.com/wXejTcaBZif0vNl1Wx8ZmvUBcAwkQ21T3AduA-BjUg8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzODMy/Mi0xNDk3Nzk0Njg4/LTg0MzAucG5n.jpeg"
+    },
+    {
+      "name": "SING Mastering, Atlanta",
+      "catno": "",
+      "entity_type": "29",
+      "entity_type_name": "Mastered At",
+      "id": 454546,
+      "resource_url": "https://api.discogs.com/labels/454546",
+      "thumbnail_url": "https://i.discogs.com/KqGRwBLKtzQ6mN2RGbZHzsF8TdUJX4GeJM23Xd3CGio/rs:fit/g:sm/q:90/h:442/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ1NDU0/Ni0xMzUxMTgwOTEw/LTEwOTMuanBlZw.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ]
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 6047,
+    "want": 1916,
+    "rating": {
+      "count": 499,
+      "average": 4.63
+    },
+    "submitter": {
+      "username": "oldies-dot-com",
+      "resource_url": "https://api.discogs.com/users/oldies-dot-com"
+    },
+    "contributors": [
+      {
+        "username": "oldies-dot-com",
+        "resource_url": "https://api.discogs.com/users/oldies-dot-com"
+      },
+      {
+        "username": "Brownish",
+        "resource_url": "https://api.discogs.com/users/Brownish"
+      },
+      {
+        "username": "handmedownurluv",
+        "resource_url": "https://api.discogs.com/users/handmedownurluv"
+      },
+      {
+        "username": "CD_WAREHOUSE_817",
+        "resource_url": "https://api.discogs.com/users/CD_WAREHOUSE_817"
+      },
+      {
+        "username": "Wicked_Dreamer",
+        "resource_url": "https://api.discogs.com/users/Wicked_Dreamer"
+      },
+      {
+        "username": "r_knx",
+        "resource_url": "https://api.discogs.com/users/r_knx"
+      },
+      {
+        "username": ".SLCOOLJ.",
+        "resource_url": "https://api.discogs.com/users/.SLCOOLJ."
+      },
+      {
+        "username": "foreveryoungrecords",
+        "resource_url": "https://api.discogs.com/users/foreveryoungrecords"
+      },
+      {
+        "username": "Xmipod",
+        "resource_url": "https://api.discogs.com/users/Xmipod"
+      },
+      {
+        "username": "DaBlackMic",
+        "resource_url": "https://api.discogs.com/users/DaBlackMic"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2016-01-05T10:20:31-08:00",
+  "date_changed": "2026-12-19T17:56:01-08:00",
+  "num_for_sale": 30,
+  "lowest_price": 14.99,
+  "master_id": 943073,
+  "master_url": "https://api.discogs.com/masters/943073",
+  "title": "Trapsoul",
+  "country": "US",
+  "released": "2015-10-02",
+  "notes": "With insert including a DL code for digital content.",
+  "released_formatted": "02 Oct 2015",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "888751511910",
+      "description": "Scanned"
+    },
+    {
+      "type": "Barcode",
+      "value": "8 8875-15119-1 0",
+      "description": "Printed"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "88875 151191-A NRP Ⓤ",
+      "description": "Side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "88875 151191-B NRP Ⓤ",
+      "description": "Side B runout"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=1lQDPOfMUIA",
+      "title": "Bryson Tiller - Right My Wrongs (Audio)",
+      "description": "Listen to the official audio for \"Right My Wrongs\" by Bryson Tiller\n\nBryson Tiller's debut album \"T R A P S O U L\" available everywhere. Get it now! Apple Music: http://smarturl.it/TRAPSOULi?IQid=yt Stream on Spotify: http://smarturl.it/TRAPSOULs?IQid=yt ",
+      "duration": 252,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=MiCHHEm-juM",
+      "title": "Bryson Tiller - Intro (Difference)[Audio]",
+      "description": "Bryson Tiller's debut album \"T R A P S O U L\" available everywhere. Get it now!\nApple Music: http://smarturl.it/TRAPSOULi?IQid=yt\nStream on Spotify: http://smarturl.it/TRAPSOULs?IQid=yt\nGoogle Play: http://smarturl.it/TRAPSOULg?IQid=yt \nAmazon: http://sma",
+      "duration": 93,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=StfjDrzZL10",
+      "title": "Bryson Tiller - Been That Way (Audio)",
+      "description": "Bryson Tiller's debut album \"T R A P S O U L\" available everywhere. Get it now! Apple Music: http://smarturl.it/TRAPSOULi?IQid=yt Stream on Spotify: http://smarturl.it/TRAPSOULs?IQid=yt Google Play: http://smarturl.it/TRAPSOULg?IQid=yt  Amazon: http://sma",
+      "duration": 202,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=_GFTWnQSG30",
+      "title": "Bryson Tiller - Let Em' Know (Audio)",
+      "description": "Bryson Tiller's debut album \"T R A P S O U L\" available everywhere. Get it now! Apple Music: http://smarturl.it/TRAPSOULi?IQid=yt Stream on Spotify: http://smarturl.it/TRAPSOULs?IQid=yt Google Play: http://smarturl.it/TRAPSOULg?IQid=yt  Amazon: http://sma",
+      "duration": 264,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=iOpJywrdCuQ",
+      "title": "Bryson Tiller - Exchange (Audio)",
+      "description": "Listen to the official audio for \"Exchange\" by Bryson Tiller\n\nBryson Tiller's debut album \"T R A P S O U L\" available everywhere. Get it now! Apple Music: http://smarturl.it/TRAPSOULi?IQid=yt Stream on Spotify: http://smarturl.it/TRAPSOULs?IQid=yt Google ",
+      "duration": 197,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=L10plVUahsg",
+      "title": "Bryson Tiller - For However Long (Audio)",
+      "description": "Bryson Tiller's debut album \"T R A P S O U L\" available everywhere. Get it now!\nApple Music: http://smarturl.it/TRAPSOULi?IQid=yt\nStream on Spotify: http://smarturl.it/TRAPSOULs?IQid=yt\nGoogle Play: http://smarturl.it/TRAPSOULg?IQid=yt \nAmazon: http://sma",
+      "duration": 126,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=EH3rfRSgKe4",
+      "title": "Bryson Tiller - Sorry Not Sorry (Audio)",
+      "description": "Bryson Tiller's debut album \"T R A P S O U L\" available everywhere. Get it now!\nApple Music: http://smarturl.it/TRAPSOULi?IQid=yt\nStream on Spotify: http://smarturl.it/TRAPSOULs?IQid=yt\nGoogle Play: http://smarturl.it/TRAPSOULg?IQid=yt \nAmazon: http://sma",
+      "duration": 203,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=zZCMyPSVWiE",
+      "title": "Bryson Tiller - The Sequence (Audio)",
+      "description": "Bryson Tiller's debut album \"T R A P S O U L\" available everywhere. Get it now!\nApple Music: http://smarturl.it/TRAPSOULi?IQid=yt\nStream on Spotify: http://smarturl.it/TRAPSOULs?IQid=yt\nGoogle Play: http://smarturl.it/TRAPSOULg?IQid=yt \nAmazon: http://sma",
+      "duration": 196,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Funk / Soul"
+  ],
+  "styles": [
+    "Trap",
+    "Contemporary R&B"
+  ],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Intro (Difference)",
+      "extraartists": [
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Engineer",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "Neil Dominique",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 3253738,
+          "resource_url": "https://api.discogs.com/artists/3253738"
+        },
+        {
+          "name": "Rob Holladay",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 1211602,
+          "resource_url": "https://api.discogs.com/artists/1211602"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Let Em' Know",
+      "extraartists": [
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Engineer",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "Aaliyah",
+          "anv": "",
+          "join": "",
+          "role": "Performer [\"Age Ain't Nothing But A Number\" Sample]",
+          "tracks": "",
+          "id": 13733,
+          "resource_url": "https://api.discogs.com/artists/13733"
+        },
+        {
+          "name": "Syksense",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 2970528,
+          "resource_url": "https://api.discogs.com/artists/2970528"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Joshua Scruggs",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 3341407,
+          "resource_url": "https://api.discogs.com/artists/3341407"
+        },
+        {
+          "name": "R. Kelly",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 14646,
+          "resource_url": "https://api.discogs.com/artists/14646"
+        },
+        {
+          "name": "Robert Kelly (8)",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"Age Ain't Nothing But A Number\" Sample]",
+          "tracks": "",
+          "id": 4356725,
+          "resource_url": "https://api.discogs.com/artists/4356725"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Exchange",
+      "extraartists": [
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Engineer",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "K.P. & Envyi",
+          "anv": "KP & Envyi",
+          "join": "",
+          "role": "Performer [\"Shorty Swing My Way\" Sample]",
+          "tracks": "",
+          "id": 240488,
+          "resource_url": "https://api.discogs.com/artists/240488"
+        },
+        {
+          "name": "The Mekanics",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 2884401,
+          "resource_url": "https://api.discogs.com/artists/2884401"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Javalyn Johnson",
+          "anv": "Javelyn Hall",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 2419991,
+          "resource_url": "https://api.discogs.com/artists/2419991"
+        },
+        {
+          "name": "Michael Hernandez (2)",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 3409070,
+          "resource_url": "https://api.discogs.com/artists/3409070"
+        },
+        {
+          "name": "Michael O. Johnson",
+          "anv": "Michael Johnson",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 1179767,
+          "resource_url": "https://api.discogs.com/artists/1179767"
+        },
+        {
+          "name": "Javalyn Johnson",
+          "anv": "Javalyn Hall",
+          "join": "",
+          "role": "Written-By [\"Shorty Swing My Way\" Sample]",
+          "tracks": "",
+          "id": 2419991,
+          "resource_url": "https://api.discogs.com/artists/2419991"
+        },
+        {
+          "name": "Michael O. Johnson",
+          "anv": "Michael Johnson",
+          "join": "",
+          "role": "Written-By [\"Shorty Swing My Way\" Sample]",
+          "tracks": "",
+          "id": 1179767,
+          "resource_url": "https://api.discogs.com/artists/1179767"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "For However Long",
+      "extraartists": [
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Engineer",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "Jodeci",
+          "anv": "",
+          "join": "",
+          "role": "Performer [\"What About Us\" Sample]",
+          "tracks": "",
+          "id": 4779,
+          "resource_url": "https://api.discogs.com/artists/4779"
+        },
+        {
+          "name": "Fayo & Chill",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 4686423,
+          "resource_url": "https://api.discogs.com/artists/4686423"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Brian DeFeo",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4984153,
+          "resource_url": "https://api.discogs.com/artists/4984153"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Donald DeGrate",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 689798,
+          "resource_url": "https://api.discogs.com/artists/689798"
+        },
+        {
+          "name": "Larry Troutman",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 217425,
+          "resource_url": "https://api.discogs.com/artists/217425"
+        },
+        {
+          "name": "Reggie Moore",
+          "anv": "Reginald Moore",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 175066,
+          "resource_url": "https://api.discogs.com/artists/175066"
+        },
+        {
+          "name": "Robert Henley (2)",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4984156,
+          "resource_url": "https://api.discogs.com/artists/4984156"
+        },
+        {
+          "name": "Roger Troutman",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 73142,
+          "resource_url": "https://api.discogs.com/artists/73142"
+        },
+        {
+          "name": "Shirley Murdock",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 113750,
+          "resource_url": "https://api.discogs.com/artists/113750"
+        },
+        {
+          "name": "Donald DeGrate",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"What About Us\" Sample]",
+          "tracks": "",
+          "id": 689798,
+          "resource_url": "https://api.discogs.com/artists/689798"
+        },
+        {
+          "name": "Larry Troutman",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"What About Us\" Sample]",
+          "tracks": "",
+          "id": 217425,
+          "resource_url": "https://api.discogs.com/artists/217425"
+        },
+        {
+          "name": "Reggie Moore",
+          "anv": "Reginald Moore",
+          "join": "",
+          "role": "Written-By [\"What About Us\" Sample]",
+          "tracks": "",
+          "id": 175066,
+          "resource_url": "https://api.discogs.com/artists/175066"
+        },
+        {
+          "name": "Roger Troutman",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"What About Us\" Sample]",
+          "tracks": "",
+          "id": 73142,
+          "resource_url": "https://api.discogs.com/artists/73142"
+        },
+        {
+          "name": "Shirley Murdock",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"What About Us\" Sample]",
+          "tracks": "",
+          "id": 113750,
+          "resource_url": "https://api.discogs.com/artists/113750"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A5",
+      "type_": "track",
+      "title": "Don't",
+      "extraartists": [
+        {
+          "name": "DopeBoi",
+          "anv": "Dope Boi",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 4737003,
+          "resource_url": "https://api.discogs.com/artists/4737003"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By, Mixed By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Bryan-Michael Cox",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 137879,
+          "resource_url": "https://api.discogs.com/artists/137879"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Isom Brandon Stewart",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4984164,
+          "resource_url": "https://api.discogs.com/artists/4984164"
+        },
+        {
+          "name": "Jermaine Dupri",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 60978,
+          "resource_url": "https://api.discogs.com/artists/60978"
+        },
+        {
+          "name": "Johnta Austin",
+          "anv": "Johntá Austin",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 404077,
+          "resource_url": "https://api.discogs.com/artists/404077"
+        },
+        {
+          "name": "Mariah Carey",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 33534,
+          "resource_url": "https://api.discogs.com/artists/33534"
+        },
+        {
+          "name": "Tavoris Hollins, Jr.",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4984171,
+          "resource_url": "https://api.discogs.com/artists/4984171"
+        },
+        {
+          "name": "Bryan-Michael Cox",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"Shake It Off\" Portion]",
+          "tracks": "",
+          "id": 137879,
+          "resource_url": "https://api.discogs.com/artists/137879"
+        },
+        {
+          "name": "Jermaine Dupri",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"Shake It Off\" Portion]",
+          "tracks": "",
+          "id": 60978,
+          "resource_url": "https://api.discogs.com/artists/60978"
+        },
+        {
+          "name": "Johnta Austin",
+          "anv": "Johntá Austin",
+          "join": "",
+          "role": "Written-By [\"Shake It Off\" Portion]",
+          "tracks": "",
+          "id": 404077,
+          "resource_url": "https://api.discogs.com/artists/404077"
+        },
+        {
+          "name": "Mariah Carey",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"Shake It Off\" Portion]",
+          "tracks": "",
+          "id": 33534,
+          "resource_url": "https://api.discogs.com/artists/33534"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A6",
+      "type_": "track",
+      "title": "Open Interlude",
+      "extraartists": [
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Engineer",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "Just Hustle",
+          "anv": "",
+          "join": "",
+          "role": "Producer [Additional Production]",
+          "tracks": "",
+          "id": 3899404,
+          "resource_url": "https://api.discogs.com/artists/3899404"
+        },
+        {
+          "name": "Bagheera Smoov",
+          "anv": "",
+          "join": "",
+          "role": "Producer [Part 1]",
+          "tracks": "",
+          "id": 4984167,
+          "resource_url": "https://api.discogs.com/artists/4984167"
+        },
+        {
+          "name": "Ayo The Producer",
+          "anv": "Ayo!",
+          "join": "",
+          "role": "Producer [Part 2]",
+          "tracks": "",
+          "id": 2830430,
+          "resource_url": "https://api.discogs.com/artists/2830430"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Alex Isley",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 5973105,
+          "resource_url": "https://api.discogs.com/artists/5973105"
+        },
+        {
+          "name": "Austin Owens",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 3581427,
+          "resource_url": "https://api.discogs.com/artists/3581427"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Eric Weston Dunn",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4984161,
+          "resource_url": "https://api.discogs.com/artists/4984161"
+        },
+        {
+          "name": "Ian Thomas (15)",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4984165,
+          "resource_url": "https://api.discogs.com/artists/4984165"
+        },
+        {
+          "name": "Alex Isley",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"My Theme\" Sample], Performer [\"My Theme\" Sample]",
+          "tracks": "",
+          "id": 5973105,
+          "resource_url": "https://api.discogs.com/artists/5973105"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A7",
+      "type_": "track",
+      "title": "Ten Nine Fourteen",
+      "extraartists": [
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Engineer",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "Keith Sweat",
+          "anv": "",
+          "join": "",
+          "role": "Performer [\"Nobody\" Sample]",
+          "tracks": "",
+          "id": 41767,
+          "resource_url": "https://api.discogs.com/artists/41767"
+        },
+        {
+          "name": "Syksense",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 2970528,
+          "resource_url": "https://api.discogs.com/artists/2970528"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Fitzgerald Scott",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 174386,
+          "resource_url": "https://api.discogs.com/artists/174386"
+        },
+        {
+          "name": "Joshua Scruggs",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 3341407,
+          "resource_url": "https://api.discogs.com/artists/3341407"
+        },
+        {
+          "name": "Keith Sweat",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 41767,
+          "resource_url": "https://api.discogs.com/artists/41767"
+        },
+        {
+          "name": "Fitzgerald Scott",
+          "anv": "F. Scott",
+          "join": "",
+          "role": "Written-By [\"Nobody\" Sample]",
+          "tracks": "",
+          "id": 174386,
+          "resource_url": "https://api.discogs.com/artists/174386"
+        },
+        {
+          "name": "Keith Sweat",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"Nobody\" Sample]",
+          "tracks": "",
+          "id": 41767,
+          "resource_url": "https://api.discogs.com/artists/41767"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A8",
+      "type_": "track",
+      "title": "The Senquence",
+      "extraartists": [
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "Shai (3)",
+          "anv": "",
+          "join": "",
+          "role": "Performer [\"Sexual\" Sample]",
+          "tracks": "",
+          "id": 200161,
+          "resource_url": "https://api.discogs.com/artists/200161"
+        },
+        {
+          "name": "Sango (4)",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 2883350,
+          "resource_url": "https://api.discogs.com/artists/2883350"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Carl \"Groove\" Martin",
+          "anv": "Carl Martin",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 304356,
+          "resource_url": "https://api.discogs.com/artists/304356"
+        },
+        {
+          "name": "Kai Wright",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 3975680,
+          "resource_url": "https://api.discogs.com/artists/3975680"
+        },
+        {
+          "name": "Marc Gay",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 221422,
+          "resource_url": "https://api.discogs.com/artists/221422"
+        },
+        {
+          "name": "Carl \"Groove\" Martin",
+          "anv": "Carl Martin",
+          "join": "",
+          "role": "Written-By [\"Sexual\" Sample]",
+          "tracks": "",
+          "id": 304356,
+          "resource_url": "https://api.discogs.com/artists/304356"
+        },
+        {
+          "name": "Marc Gay",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"Sexual\" Sample]",
+          "tracks": "",
+          "id": 221422,
+          "resource_url": "https://api.discogs.com/artists/221422"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Rambo",
+      "extraartists": [
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Engineer",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "Эдуард Хиль",
+          "anv": "Eduardo Khil",
+          "join": "",
+          "role": "Performer [\"Beryozovy Sok\" Sample]",
+          "tracks": "",
+          "id": 811762,
+          "resource_url": "https://api.discogs.com/artists/811762"
+        },
+        {
+          "name": "Syksense",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 2970528,
+          "resource_url": "https://api.discogs.com/artists/2970528"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Joshua Scruggs",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 3341407,
+          "resource_url": "https://api.discogs.com/artists/3341407"
+        },
+        {
+          "name": "Вениамин Баснер",
+          "anv": "Venjamin Basner",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 1352700,
+          "resource_url": "https://api.discogs.com/artists/1352700"
+        },
+        {
+          "name": "Вениамин Баснер",
+          "anv": "Veniamin Basner",
+          "join": "",
+          "role": "Written-By [\"Beryozovy Sok\" Sample]",
+          "tracks": "",
+          "id": 1352700,
+          "resource_url": "https://api.discogs.com/artists/1352700"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "502 Come Up",
+      "extraartists": [
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Engineer",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "Gravez (4)",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 4984160,
+          "resource_url": "https://api.discogs.com/artists/4984160"
+        },
+        {
+          "name": "J Louis",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 1142989,
+          "resource_url": "https://api.discogs.com/artists/1142989"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Christopher T. Justice",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4984152,
+          "resource_url": "https://api.discogs.com/artists/4984152"
+        },
+        {
+          "name": "Joshua Huizar",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4984158,
+          "resource_url": "https://api.discogs.com/artists/4984158"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Sorry Not Sorry",
+      "extraartists": [
+        {
+          "name": "Milli Beatz",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 4984166,
+          "resource_url": "https://api.discogs.com/artists/4984166"
+        },
+        {
+          "name": "Timbaland",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 35125,
+          "resource_url": "https://api.discogs.com/artists/35125"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By, Mixed By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Jetmir Salii",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4984170,
+          "resource_url": "https://api.discogs.com/artists/4984170"
+        },
+        {
+          "name": "Timothy Mosley",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 610304,
+          "resource_url": "https://api.discogs.com/artists/610304"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B4",
+      "type_": "track",
+      "title": "Been That Way",
+      "extraartists": [
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Engineer",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "Fade Majah",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 4851703,
+          "resource_url": "https://api.discogs.com/artists/4851703"
+        },
+        {
+          "name": "Timbaland",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 35125,
+          "resource_url": "https://api.discogs.com/artists/35125"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Evon Barnes",
+          "anv": "Evon O. Barnes Jr.",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4851706,
+          "resource_url": "https://api.discogs.com/artists/4851706"
+        },
+        {
+          "name": "Timothy Mosley",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 610304,
+          "resource_url": "https://api.discogs.com/artists/610304"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B5",
+      "type_": "track",
+      "title": "Overtime",
+      "extraartists": [
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Engineer",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "J Louis",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 1142989,
+          "resource_url": "https://api.discogs.com/artists/1142989"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Joshua Huizar",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4984158,
+          "resource_url": "https://api.discogs.com/artists/4984158"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B6",
+      "type_": "track",
+      "title": "Right My Wrongs",
+      "extraartists": [
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Black Mic",
+          "join": "",
+          "role": "Engineer",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Fabian Marasciullo",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By",
+          "tracks": "",
+          "id": 246078,
+          "resource_url": "https://api.discogs.com/artists/246078"
+        },
+        {
+          "name": "McCoy (6)",
+          "anv": "",
+          "join": "",
+          "role": "Mixed By [Assistant]",
+          "tracks": "",
+          "id": 4984151,
+          "resource_url": "https://api.discogs.com/artists/4984151"
+        },
+        {
+          "name": "Submotion Orchestra",
+          "anv": "",
+          "join": "",
+          "role": "Performer [\"All Yours\" Sample]",
+          "tracks": "",
+          "id": 2051849,
+          "resource_url": "https://api.discogs.com/artists/2051849"
+        },
+        {
+          "name": "The Mekanics",
+          "anv": "",
+          "join": "",
+          "role": "Producer",
+          "tracks": "",
+          "id": 2884401,
+          "resource_url": "https://api.discogs.com/artists/2884401"
+        },
+        {
+          "name": "Neil Dominique",
+          "anv": "",
+          "join": "",
+          "role": "Producer [Additional Production]",
+          "tracks": "",
+          "id": 3253738,
+          "resource_url": "https://api.discogs.com/artists/3253738"
+        },
+        {
+          "name": "Rob Holladay",
+          "anv": "",
+          "join": "",
+          "role": "Producer [Additional Production]",
+          "tracks": "",
+          "id": 1211602,
+          "resource_url": "https://api.discogs.com/artists/1211602"
+        },
+        {
+          "name": "The Klasix",
+          "anv": "",
+          "join": "",
+          "role": "Producer [Additional Production]",
+          "tracks": "",
+          "id": 1095443,
+          "resource_url": "https://api.discogs.com/artists/1095443"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Recorded By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "Bryson Tiller",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4186500,
+          "resource_url": "https://api.discogs.com/artists/4186500"
+        },
+        {
+          "name": "De'jon Howerton",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4659825,
+          "resource_url": "https://api.discogs.com/artists/4659825"
+        },
+        {
+          "name": "Dom Howard",
+          "anv": "Dominic Howard",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 1465339,
+          "resource_url": "https://api.discogs.com/artists/1465339"
+        },
+        {
+          "name": "Michael \"Black Mic\" Williams",
+          "anv": "Michael Williams",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 2884571,
+          "resource_url": "https://api.discogs.com/artists/2884571"
+        },
+        {
+          "name": "Michael Hernandez (2)",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 3409070,
+          "resource_url": "https://api.discogs.com/artists/3409070"
+        },
+        {
+          "name": "Neil Dominique",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 3253738,
+          "resource_url": "https://api.discogs.com/artists/3253738"
+        },
+        {
+          "name": "Robert Watson (9)",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 4984155,
+          "resource_url": "https://api.discogs.com/artists/4984155"
+        },
+        {
+          "name": "Ruby Wood",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 2051846,
+          "resource_url": "https://api.discogs.com/artists/2051846"
+        },
+        {
+          "name": "Tommy Evans (6)",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 2252279,
+          "resource_url": "https://api.discogs.com/artists/2252279"
+        },
+        {
+          "name": "Dom Howard",
+          "anv": "Dominic Howard",
+          "join": "",
+          "role": "Written-By [\"All Yours\" Sample]",
+          "tracks": "",
+          "id": 1465339,
+          "resource_url": "https://api.discogs.com/artists/1465339"
+        },
+        {
+          "name": "Ruby Wood",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"All Yours\" Sample]",
+          "tracks": "",
+          "id": 2051846,
+          "resource_url": "https://api.discogs.com/artists/2051846"
+        },
+        {
+          "name": "Tommy Evans (6)",
+          "anv": "",
+          "join": "",
+          "role": "Written-By [\"All Yours\" Sample]",
+          "tracks": "",
+          "id": 2252279,
+          "resource_url": "https://api.discogs.com/artists/2252279"
+        }
+      ],
+      "duration": ""
+    }
+  ],
+  "extraartists": [
+    {
+      "name": "Tunji Balogun",
+      "anv": "",
+      "join": "",
+      "role": "A&R",
+      "tracks": "",
+      "id": 2265984,
+      "resource_url": "https://api.discogs.com/artists/2265984"
+    },
+    {
+      "name": "Chase Ichiki",
+      "anv": "",
+      "join": "",
+      "role": "Coordinator [Creative Coordination]",
+      "tracks": "",
+      "id": 4984159,
+      "resource_url": "https://api.discogs.com/artists/4984159"
+    },
+    {
+      "name": "Vlad Sepetov",
+      "anv": "",
+      "join": "",
+      "role": "Design [Graphic Design & Packaging]",
+      "tracks": "",
+      "id": 3890926,
+      "resource_url": "https://api.discogs.com/artists/3890926"
+    },
+    {
+      "name": "Neil Dominique",
+      "anv": "",
+      "join": "",
+      "role": "Management",
+      "tracks": "",
+      "id": 3253738,
+      "resource_url": "https://api.discogs.com/artists/3253738"
+    },
+    {
+      "name": "Colin Leonard",
+      "anv": "",
+      "join": "",
+      "role": "Mastered By",
+      "tracks": "",
+      "id": 1532037,
+      "resource_url": "https://api.discogs.com/artists/1532037"
+    },
+    {
+      "name": "Rolexx",
+      "anv": "",
+      "join": "",
+      "role": "Photography By",
+      "tracks": "",
+      "id": 4984157,
+      "resource_url": "https://api.discogs.com/artists/4984157"
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/LD73flFmaMXNfaesXB9z7b4PNRPd_2cJIaLI7BIagYI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTcyOTExNjE3/MC00Njk2LmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/LD73flFmaMXNfaesXB9z7b4PNRPd_2cJIaLI7BIagYI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTcyOTExNjE3/MC00Njk2LmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/60Cx3Btp90G_Ycmy6ghhmkOCJEcupn9w8J_E2zooTuc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTcyOTExNjE3/MC00Njk2LmpwZWc.jpeg",
+      "width": 600,
+      "height": 597
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/f4L1pTBvD_1T1R85jzChLhPvpkGzDKykReedy0nY7oA/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTcyOTExNjE3/MC0xNTQwLmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/f4L1pTBvD_1T1R85jzChLhPvpkGzDKykReedy0nY7oA/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTcyOTExNjE3/MC0xNTQwLmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/cleuW7S8iVmOZZI44tMS-DuRSBpsH-3uQT6HnYy-H7I/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTcyOTExNjE3/MC0xNTQwLmpwZWc.jpeg",
+      "width": 597,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/CSUGpQv3QaUdSw_9_zt5weKCUOVQDLOwX-wkGONiMOU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTQ1MjA5NTg2/MC0zMzI0LmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/CSUGpQv3QaUdSw_9_zt5weKCUOVQDLOwX-wkGONiMOU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTQ1MjA5NTg2/MC0zMzI0LmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/5HMtFhU7buu0jqKhtwXa9Jw300WvFB1uGRB6bge-J7k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTQ1MjA5NTg2/MC0zMzI0LmpwZWc.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/jPX7ykAi-VTrAYjsaDIzBXx0HmnG1PzNRIQrbC-0lwI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTY0MDcxMTUw/MS03OTA4LmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/jPX7ykAi-VTrAYjsaDIzBXx0HmnG1PzNRIQrbC-0lwI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTY0MDcxMTUw/MS03OTA4LmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/3eYNyj4Ykd2P5lYpHGX4oOy6OVd9R7OSqu2BRKHid5E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTY0MDcxMTUw/MS03OTA4LmpwZWc.jpeg",
+      "width": 600,
+      "height": 599
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/jb6402Sxu8zgWdseUCDCPzHe7L_OHXNlGagZXV3IFyw/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTY0MDcxMTUw/OS03Nzg5LmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/jb6402Sxu8zgWdseUCDCPzHe7L_OHXNlGagZXV3IFyw/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTY0MDcxMTUw/OS03Nzg5LmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/gtg4nTCixG-NeZ3c-hfUJkezIICligK5wtNW3WwzDZM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTY0MDcxMTUw/OS03Nzg5LmpwZWc.jpeg",
+      "width": 597,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/60Cx3Btp90G_Ycmy6ghhmkOCJEcupn9w8J_E2zooTuc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzc1/NDgtMTcyOTExNjE3/MC00Njk2LmpwZWc.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}
